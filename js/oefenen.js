@@ -1,9 +1,12 @@
 import { laadToetsen, haalToets, PROVINCIES, toetsId, splitsId, nakijken, tekenKaart, kaartUrl,
-         alleItems, $, el } from "./topo.js?v=3";
+         alleItems, $, el } from "./topo.js?v=4";
+import { startStap, stapAan, zetWeergave } from "./stap.js?v=4";
 
-let data = null, groep = 5, toets = null, pins = null;
+let data = null, groep = 5, toets = null, pins = null, stap = null;
+function sluitStap() { if (stap) { stap.sluit(); stap = null; } }
 
 function toonLijst() {
+  sluitStap();
   $("sKies").hidden = false; $("sOefen").hidden = true;
   const lijst = $("lijst"); lijst.innerHTML = "";
   PROVINCIES.forEach(slug => {
@@ -30,6 +33,7 @@ $("groep").addEventListener("click", e => {
 $("terug").addEventListener("click", toonLijst);
 
 function start(id) {
+  sluitStap();
   toets = haalToets(data, id);
   if (!toets) return toonLijst();
   $("sKies").hidden = true; $("sOefen").hidden = false;
@@ -67,7 +71,32 @@ function start(id) {
   $("scoreBalk").hidden = true; $("foutKnop").hidden = true;
   const url = new URL(location); url.searchParams.set("t", id); history.replaceState(null, "", url);
   window.scrollTo(0, 0);
+  if (stapAan()) openStap();
 }
+
+function openStap() {
+  if (!toets || $("sOefen").hidden) return;
+  sluitStap();
+  const items = alleItems(toets);
+  stap = startStap({
+    titel: toets.naam, groep: toets.groep, kaartHouder: $("kaart"), form: $("vragen"), pins, items,
+    leerkaart: kaartUrl(toets.id, "label"),
+    onTerug: toonLijst,
+    onLijst: () => { zetWeergave(false); sluitStap(); },
+    scoreTekst: () => $("scoreBalk").hidden ? null : $("scoreBalk").textContent,
+    acties: () => {
+      const a = [{ tekst: "Nakijken", klasse: "groen groot", actie: () => { $("nakijkKnop").click(); stap.ververs(); stap.toonOverzicht(); } }];
+      if (!$("foutKnop").hidden) a.push({ tekst: "Foute opnieuw", actie: () => {
+        $("foutKnop").click();
+        const leeg = items.find(i => { const x = document.querySelector(`#vragen input[data-id="${i.id}"]`); return x && !x.readOnly; });
+        if (leeg) stap.ga(leeg.id, false); else stap.ververs();
+      } });
+      a.push({ tekst: "Alles opnieuw", klasse: "grijs", actie: () => start(toets.id) });
+      return a;
+    }
+  });
+}
+$("weergaveKnop").addEventListener("click", () => { zetWeergave(true); openStap(); });
 
 $("nakijkKnop").addEventListener("click", () => {
   const antwoorden = {};
@@ -88,7 +117,7 @@ $("nakijkKnop").addEventListener("click", () => {
   const pct = n.totaal ? n.score / n.totaal : 0;
   sb.append(el("b", "", `${n.score} van de ${n.totaal} goed ${pct === 1 ? "🏆 Alles goed!" : pct >= .8 ? "👍" : "💪 Blijf oefenen!"}`));
   $("foutKnop").hidden = pct === 1;
-  sb.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  if (!stap) sb.scrollIntoView({ behavior: "smooth", block: "nearest" });
 });
 
 $("foutKnop").addEventListener("click", () => {
@@ -97,7 +126,7 @@ $("foutKnop").addEventListener("click", () => {
     const i = rij.querySelector("input"); i.value = ""; pins.get(i.dataset.id).classList.remove("fout");
   });
   $("foutKnop").hidden = true; $("scoreBalk").hidden = true;
-  const eerste = document.querySelector("#vragen input:not([readonly])"); if (eerste) eerste.focus();
+  const eerste = document.querySelector("#vragen input:not([readonly])"); if (eerste && !stap) eerste.focus();
 });
 $("opnieuwKnop").addEventListener("click", () => start(toets.id));
 

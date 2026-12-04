@@ -1,7 +1,8 @@
 import { DEMO, haalKlas, registreer, login, geldigePin, openToetsen, haalToetsInstelling,
-         haalMijnWerk, leverIn } from "./firebase.js?v=3";
+         haalMijnWerk, leverIn } from "./firebase.js?v=4";
 import { laadToetsen, haalToets, filterToets, alleItems, nakijken, cijfer, cijferTekst,
-         tekenKaart, kaartUrl, splitsId, $, el } from "./topo.js?v=3";
+         tekenKaart, kaartUrl, splitsId, $, el } from "./topo.js?v=4";
+import { startStap, stapAan, zetWeergave } from "./stap.js?v=4";
 
 const SK = "topo-sessie";
 let data = null;
@@ -10,13 +11,16 @@ let nieuw = false;
 let huidig = null;          // { toets, inst, pins, modus: 'maken'|'uitslag', werk }
 let concept = null;         // { antwoorden, gestart, weg, wegSec }
 let wegSinds = null;
+let stap = null;            // stap-voor-stapweergave (telefoon)
 
 if (DEMO) {
   $("demoBand").hidden = false;
   document.querySelectorAll("a[href$='.html']").forEach(a => a.href += "?demo=1");
 }
 
+function sluitStap() { if (stap) { stap.sluit(); stap = null; } }
 function toon(id) {
+  if (id !== "sToets") sluitStap();
   ["sLogin", "sKies", "sToets", "sKlaar"].forEach(s => $(s).hidden = s !== id);
   window.scrollTo(0, 0);
 }
@@ -140,7 +144,7 @@ function startToets(inst) {
   startWegMeten();
   toon("sToets");
   const eerste = $("vragen").querySelector("input");
-  if (eerste) setTimeout(() => eerste.focus({ preventScroll: true }), 50);
+  if (eerste && !stapAan()) setTimeout(() => eerste.focus({ preventScroll: true }), 50);
 }
 
 function toonUitslag(inst, werk) {
@@ -152,6 +156,7 @@ function toonUitslag(inst, werk) {
 }
 
 function tekenToets() {
+  sluitStap();
   const { toets, modus } = huidig;
   $("toetsTitel").textContent = toets.naam;
   $("toetsGroep").textContent = "Groep " + toets.groep;
@@ -215,7 +220,25 @@ function tekenToets() {
     $("uitslagKop").style.marginBottom = "12px";
   }
   werkVoortgangBij();
+  if (stapAan()) setTimeout(openStap, 0);
 }
+
+function openStap() {
+  if (!huidig || $("sToets").hidden) return;
+  sluitStap();
+  const items = alleItems(huidig.toets);
+  const leeg = items.find(i => !((concept && concept.antwoorden[i.id]) || "").trim());
+  stap = startStap({
+    titel: huidig.toets.naam, groep: huidig.toets.groep,
+    kaartHouder: $("kaart"), form: $("vragen"), pins: huidig.pins, items,
+    startId: huidig.modus === "maken" && leeg ? leeg.id : items[0].id,
+    onTerug: () => $("terug").click(),
+    onLijst: () => { zetWeergave(false); sluitStap(); },
+    acties: () => huidig.modus === "maken" ? [{ tekst: "Inleveren ✓", klasse: "groen groot", actie: () => $("inleverKnop").click() }] : [],
+    scoreTekst: () => huidig.modus === "uitslag" ? $("uitslagKop").textContent : null
+  });
+}
+$("weergaveKnop").addEventListener("click", () => { zetWeergave(true); openStap(); });
 
 function markeer(id) {
   if (!huidig || !huidig.pins) return;

@@ -81,13 +81,13 @@ h2{font-weight:900;margin:0 0 10px;font-size:22px}
 .kaart-kolom{position:sticky;top:12px;text-align:center}
 .kaart-wrap{position:relative;display:inline-block;max-width:100%;vertical-align:top;border-radius:16px;overflow:hidden;box-shadow:0 2px 0 var(--lijn),0 8px 22px rgba(80,50,20,.08);background:#00ccff;user-select:none;-webkit-user-select:none}
 .kaart-wrap img{display:block;max-width:100%;width:auto;height:auto;max-height:calc(100vh - 130px);pointer-events:none}
-.pin{position:absolute;transform:translate(-50%,-50%);min-width:clamp(18px,2vw,27px);height:clamp(18px,2vw,27px);padding:0 4px;border-radius:999px;background:#fff;border:3px solid var(--c,#333);color:var(--c,#333);font-weight:900;font-size:clamp(10px,1.05vw,14px);line-height:1;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.35);z-index:2;font-family:inherit}
+.pin{position:absolute;transform:translate(-50%,-50%) scale(var(--ps,1));min-width:clamp(18px,2vw,27px);height:clamp(18px,2vw,27px);padding:0 4px;border-radius:999px;background:#fff;border:3px solid var(--c,#333);color:var(--c,#333);font-weight:900;font-size:clamp(10px,1.05vw,14px);line-height:1;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.35);z-index:2;font-family:inherit}
 .pin.steden{--c:var(--pin-steden)}
 .pin.wateren{--c:var(--pin-wateren)}
 .pin.gebieden{--c:var(--pin-gebieden);border-radius:6px}
 .pin.provincies{--c:var(--pin-provincies);border-radius:6px}
 .pin.ingevuld{background:var(--c);color:#fff}
-.pin.actief{background:var(--geel);color:var(--tekst);border-color:var(--tekst);z-index:5;transform:translate(-50%,-50%) scale(1.35);animation:puls 1.2s infinite}
+.pin.actief{background:var(--geel);color:var(--tekst);border-color:var(--tekst);z-index:5;transform:translate(-50%,-50%) scale(calc(var(--ps,1) * 1.35));animation:puls 1.2s infinite}
 .pin.goed{background:var(--goed);border-color:var(--goed);color:#fff}
 .pin.fout{background:var(--fout);border-color:var(--fout);color:#fff}
 @keyframes puls{0%,100%{box-shadow:0 0 0 0 rgba(243,170,25,.8)}50%{box-shadow:0 0 0 8px rgba(243,170,25,0)}}
@@ -100,8 +100,8 @@ h2{font-weight:900;margin:0 0 10px;font-size:22px}
 .cat-stip.gebieden{--c:var(--pin-gebieden);border-radius:3px} .cat-stip.provincies{--c:var(--pin-provincies);border-radius:3px}
 .vraag{display:grid;grid-template-columns:44px 1fr;gap:8px;align-items:center;margin-bottom:7px}
 .vraag .nr{height:40px;border-radius:12px;background:#fff;border:3px solid var(--c);color:var(--c);display:grid;place-items:center;font-weight:900;cursor:pointer}
-.vraag .nr.steden{--c:var(--pin-steden)} .vraag .nr.wateren{--c:var(--pin-wateren)}
-.vraag .nr.gebieden{--c:var(--pin-gebieden)} .vraag .nr.provincies{--c:var(--pin-provincies)}
+.nr.steden,.stap-chip.steden{--c:var(--pin-steden)} .nr.wateren,.stap-chip.wateren{--c:var(--pin-wateren)}
+.nr.gebieden,.stap-chip.gebieden{--c:var(--pin-gebieden)} .nr.provincies,.stap-chip.provincies{--c:var(--pin-provincies)}
 .vraag input{width:100%;padding:9px 12px;border:2px solid var(--lijn);border-radius:12px;background:#fff;font-size:18px}
 .vraag input:focus{outline:none;border-color:var(--geel);box-shadow:0 0 0 3px rgba(243,170,25,.35)}
 .vraag.goed input{border-color:var(--goed);background:#eef8ef}
@@ -166,6 +166,63 @@ table.tabel{width:100%;border-collapse:collapse;font-size:15px;background:#fff;b
 .tag.bijna{background:#fff0d6;color:var(--bijna)}
 code.link{background:#f5ede1;padding:2px 8px;border-radius:8px;font-size:15px;word-break:break-all}
 .nog-niet{font-size:15px;margin-top:10px}
+
+
+/* ---------- stap voor stap (telefoon) ---------- */
+html.stap-open,html.stap-open body{overflow:hidden;overscroll-behavior:none}
+.stap{position:fixed;left:0;right:0;top:0;height:100vh;height:100dvh;z-index:60;background:var(--bg);display:flex;flex-direction:column}
+.stap-kop{display:flex;align-items:center;gap:8px;padding:8px 10px;padding-top:calc(8px + env(safe-area-inset-top));background:var(--roest);color:#fff;flex:none;grid-area:kop}
+.stap-knop{border:none;background:rgba(255,255,255,.18);color:#fff;border-radius:12px;min-width:42px;height:42px;font-size:20px;font-weight:900;cursor:pointer;flex:none}
+.stap-knop.aan{background:var(--geel);color:var(--tekst)}
+.stap-titel{flex:1;min-width:0;display:flex;align-items:center;gap:6px;font-size:18px;white-space:nowrap;overflow:hidden}
+.stap-titel b{overflow:hidden;text-overflow:ellipsis}
+.stap-titel .groep-label{font-size:12px;padding:1px 8px;color:var(--tekst);flex:none}
+.stap-teller{font-weight:900;font-size:15px;background:rgba(255,255,255,.18);border-radius:999px;padding:5px 10px;flex:none}
+.stap-kaart{position:relative;flex:1;min-height:0;overflow:hidden;background:#00ccff;touch-action:none;user-select:none;-webkit-user-select:none;grid-area:kaart}
+.stap-kaart .kaart-wrap{position:absolute;left:0;top:0;transform-origin:0 0;border-radius:0;box-shadow:none;display:block;max-width:none;will-change:transform}
+.stap-kaart .kaart-wrap img{width:100%;height:100%;max-width:none;max-height:none}
+.stap .pin{min-width:30px;height:30px;font-size:14px;padding:0 5px}
+.leerkaart-aan .pin{display:none}
+.stap-zoom{position:absolute;right:8px;bottom:22px;display:flex;flex-direction:column;gap:6px;z-index:6}
+.stap.laag .stap-zoom{display:none}
+.stap-zoom button{width:40px;height:40px;opacity:.9;border-radius:12px;border:none;background:rgba(255,255,255,.92);font-size:20px;font-weight:900;color:var(--tekst);box-shadow:0 1px 4px rgba(0,0,0,.25);cursor:pointer}
+.stap-paneel{flex:none;background:#fff;padding:12px 10px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -3px 12px rgba(80,50,20,.14);border-radius:18px 18px 0 0;margin-top:-14px;position:relative;z-index:7;grid-area:paneel}
+.stap-paneel>*{max-width:760px;margin-left:auto;margin-right:auto}
+.stap-info{display:flex;align-items:center;gap:8px;margin-bottom:8px;min-height:32px;flex-wrap:wrap}
+.stap-info .nr{min-width:36px;height:32px;border-radius:10px;border:3px solid var(--c);color:var(--c);display:grid;place-items:center;font-weight:900;padding:0 5px}
+.stap-cat{font-weight:800;color:var(--zacht);font-size:15px}
+.stap-status{font-weight:900;font-size:15px;width:100%}
+.stap-status:empty{display:none}
+.stap-status.goed{color:var(--goed)} .stap-status.fout{color:var(--fout)} .stap-status.bijna{color:var(--bijna)}
+.stap-invoer{display:flex;gap:8px;align-items:stretch}
+.stap-invoer input{flex:1;min-width:0;font-size:20px;padding:10px 12px;border:3px solid var(--lijn);border-radius:14px;background:#fff;color:var(--tekst)}
+.stap-invoer input:focus{outline:none;border-color:var(--geel)}
+.stap-invoer input.goed{border-color:var(--goed);background:#eef8ef}
+.stap-invoer input.fout{border-color:var(--fout);background:#fdeeee}
+.stap-invoer input.bijna{border-color:var(--bijna);background:#fff6e5}
+.stap-pijl{flex:none;width:54px;border:none;border-radius:14px;background:#efe5d6;font-size:20px;font-weight:900;cursor:pointer;color:var(--tekst);touch-action:manipulation}
+.stap-pijl.klaar{width:auto;padding:0 14px;background:var(--groen);color:#fff;font-size:17px}
+.stap-pijl:disabled{opacity:.35}
+.stap-overzicht{position:absolute;inset:0;background:rgba(43,33,24,.5);display:flex;align-items:flex-end;z-index:20}
+.stap-overzicht .doos{background:#fff;width:100%;max-height:88%;overflow:auto;border-radius:22px 22px 0 0;padding:16px 16px calc(16px + env(safe-area-inset-bottom))}
+.stap-overzicht h2{margin:0}
+.stap-score{font-weight:800;margin:8px 0 4px}
+.stap-chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(48px,1fr));gap:8px;margin:10px 0 16px}
+.stap-chip{height:46px;border-radius:12px;border:3px solid var(--c);background:#fff;color:var(--c);font-weight:900;font-size:16px;cursor:pointer}
+.stap-chip.ingevuld{background:var(--c);color:#fff}
+.stap-chip.goed{background:var(--goed);border-color:var(--goed);color:#fff}
+.stap-chip.fout{background:var(--fout);border-color:var(--fout);color:#fff}
+.stap-chip.bijna{background:var(--bijna);border-color:var(--bijna);color:#fff}
+.stap-chip.huidig{outline:3px solid var(--geel);outline-offset:2px}
+.stap-acties{display:flex;flex-direction:column;gap:10px}
+.stap-acties .knop{width:100%}
+.stap-link{display:block;width:100%;background:none;border:none;color:var(--zacht);text-decoration:underline;margin-top:14px;font-weight:800;cursor:pointer;font-size:15px}
+/* telefoon dwars: kaart links, vraag rechts */
+@media (orientation: landscape) and (max-height: 520px){
+  .stap{display:grid;grid-template-columns:1fr minmax(260px,38%);grid-template-rows:auto 1fr;grid-template-areas:"kop kop" "kaart paneel"}
+  .stap-paneel{margin:0;border-radius:0;box-shadow:-3px 0 12px rgba(80,50,20,.12);overflow:auto}
+}
+.weergave-knop{margin-left:auto}
 
 @media (max-width: 900px){
   .toets-layout,.detail-layout{grid-template-columns:1fr}

@@ -22,6 +22,10 @@ Leerling-logins en klassen zijn **dezelfde als bij de plus-opdrachten**: de app 
 4. Leerlingen openen de link (staat bovenaan de leerkrachtpagina, met de klascode erin), loggen in en kiezen hun toets.
 5. Zet de toets weer **dicht** als iedereen klaar is.
 
+## Op een telefoon
+Op een smal scherm (telefoon) gaat de toets automatisch in de stand **één vraag tegelijk**: de kaart zoomt naar de pin van de vraag, en het invulveld staat vast onderaan, boven het toetsenbord. Met ◀ ▶ of Enter ga je naar de volgende vraag. Tik op een pin om naar die vraag te springen. Met ☰ zie je alle vragen en kun je inleveren. Schuif met één vinger, zoom met twee. Bij oefenen wisselt 👀 tussen de lege kaart en de leerkaart.
+Op de computer kan het ook met de knop **🎯 Eén vraag tegelijk**. De keuze wordt per apparaat onthouden.
+
 ## Nakijken
 - Hoofdletters, accenten, streepjes en schrijfwijzen als *Den Bosch* of *Sint Pietersberg* worden goed gerekend.
 - **Kleine spelfout = goed** (aan/uit per toets): één letter fout (lange namen: twee) telt als goed en krijgt het label *bijna*.
@@ -43,6 +47,6 @@ De data staat in `data/toetsen.json`, de kaarten in `images/` (`-blind` = toetsk
 Zet `?demo=1` achter een adres (bijv. `leerkracht.html?demo=1`). Alles blijft dan in je eigen browser; de klascode is `demo`.
 
 ## Updates
-GitHub Pages laat browsers bestanden tot 10 minuten bewaren. Pas je een `.js`-bestand aan, verhoog dan overal het versienummer (`?v=3` → `?v=4`).
+GitHub Pages laat browsers bestanden tot 10 minuten bewaren. Pas je een `.js`-bestand aan, verhoog dan overal het versienummer (`?v=4` → `?v=5`).
 
 Kaarten: topomania.net

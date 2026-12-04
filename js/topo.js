@@ -18,7 +18,7 @@ export const CATEGORIE = {
 let _data = null;
 export async function laadToetsen() {
   if (_data) return _data;
-  const res = await fetch("data/toetsen.json?v=3");
+  const res = await fetch("data/toetsen.json?v=4");
   _data = await res.json();
   return _data;
 }

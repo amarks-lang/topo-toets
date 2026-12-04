@@ -1,8 +1,8 @@
 import { DEMO, volgLeerkracht, loginLeerkracht, logoutLeerkracht, isLeerkracht, lijstKlassen, nieuweKlas,
          volgInstellingen, bewaarInstelling, volgTopoWerk, bewaarCorrecties, wisTopoWerk, volgAccounts,
-         verwijderAccount } from "./firebase.js?v=3";
+         verwijderAccount } from "./firebase.js?v=4";
 import { laadToetsen, haalToets, alleToetsIds, toetsNaam, splitsId, nakijken, cijfer, cijferTekst, tekenKaart,
-         CATEGORIE, $, el, tijd } from "./topo.js?v=3";
+         CATEGORIE, $, el, tijd } from "./topo.js?v=4";
 
 let data = null;
 let klassen = [], klas = null;
