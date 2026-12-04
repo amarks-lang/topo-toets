@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Topo Toets · De Linde</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/stijl.css?v=3">
+</head>
+<body>
+<div class="kopbalk"><div class="binnen">
+  <a class="merk" href="index.html"><span class="bol">🗺️</span> Topo Toets</a>
+</div></div>
+
+<main>
+  <h1>Topografie van Nederland</h1>
+  <p class="uitleg">Groep 5 en 6 · provincies, plaatsen, wateren en gebieden.</p>
+
+  <div class="tegels">
+    <a class="tegel" href="toets.html" style="--k:var(--roest)">
+      <div class="ico">✏️</div>
+      <h2>Toets maken</h2>
+      <p>Log in met de klascode, je naam en je geheime code. Maak de toets die je juf of meester heeft klaargezet.</p>
+    </a>
+    <a class="tegel" href="oefenen.html" style="--k:var(--groen)">
+      <div class="ico">🧭</div>
+      <h2>Oefenen</h2>
+      <p>Bekijk de leerkaart en oefen zo vaak je wilt. Je ziet meteen wat goed is.</p>
+    </a>
+    <a class="tegel" href="leerkracht.html" style="--k:var(--geel)">
+      <div class="ico">🧑‍🏫</div>
+      <h2>Leerkracht</h2>
+      <p>Toetsen openzetten, resultaten bekijken en nakijken.</p>
+    </a>
+  </div>
+  <p class="uitleg" style="margin-top:30px">Kaarten: topomania.net</p>
+</main>
+<script type="module">
+  import { DEMO } from "./js/firebase.js?v=3";
+  if (DEMO) document.querySelectorAll("a[href$='.html']").forEach(a => a.href += "?demo=1");
+</script>
+</body>
+</html>

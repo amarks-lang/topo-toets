@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Topo Toets · leerkracht</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/stijl.css?v=3">
+</head>
+<body>
+<div id="demoBand" class="demo-band" hidden>Demo-modus: alles blijft in deze browser</div>
+<div class="kopbalk"><div class="binnen">
+  <a class="merk" href="index.html"><span class="bol">🗺️</span> Topo Toets · leerkracht</a>
+  <div class="rechts">
+    <span class="wie" id="wie"></span>
+    <button class="kopknop" id="uitlog" hidden>Uitloggen</button>
+  </div>
+</div></div>
+
+<main>
+  <section id="sLogin" class="smal" hidden>
+    <h1>Leerkracht</h1>
+    <div class="paneel">
+      <p>Log in met je schoolaccount om toetsen open te zetten en resultaten te bekijken.</p>
+      <button class="knop groot" id="loginKnop">Inloggen met Google</button>
+      <div class="melding fout" id="loginMelding"></div>
+    </div>
+  </section>
+
+  <section id="sApp" hidden>
+    <div class="rij" style="justify-content:space-between;align-items:flex-end">
+      <div class="rij">
+        <label class="veld" style="margin:0;min-width:240px"><span>Klas</span><select id="klasKeuze"></select></label>
+        <button class="knop grijs klein" id="nieuweKlasKnop" style="align-self:flex-end;margin-bottom:6px">+ Nieuwe klas</button>
+      </div>
+      <div class="uitleg" id="klasLink" style="max-width:560px"></div>
+    </div>
+
+    <div class="tabs" style="margin-top:16px">
+      <button class="tab actief" data-tab="tToetsen">Toetsen</button>
+      <button class="tab" data-tab="tOverzicht">Overzicht cijfers</button>
+      <button class="tab" data-tab="tLeerlingen">Leerlingen</button>
+    </div>
+
+    <!-- TOETSEN -->
+    <div id="tToetsen">
+      <div id="toetsGrid">
+        <div class="rij" style="justify-content:space-between">
+          <div class="groepwissel" id="groep"><button data-g="5" class="actief">Groep 5</button><button data-g="6">Groep 6</button></div>
+          <span class="uitleg" id="openTelling"></span>
+        </div>
+        <div class="lk-grid" id="grid"></div>
+      </div>
+
+      <div id="toetsDetail" hidden>
+        <div class="toets-kop">
+          <button class="knop grijs klein" id="terug">← Alle toetsen</button>
+          <h1 id="dTitel"></h1>
+          <span class="groep-label" id="dGroep"></span>
+        </div>
+        <div class="paneel" style="margin-bottom:16px">
+          <div class="instellingen">
+            <label class="schakel"><input type="checkbox" id="dOpen"><span class="baan"></span><span id="dOpenTekst">Toets is dicht</span></label>
+            <label>Leerling ziet na inleveren:
+              <select id="dTerug">
+                <option value="geen">alleen "ingeleverd"</option>
+                <option value="score">de score</option>
+                <option value="alles">score + wat goed en fout was</option>
+              </select>
+            </label>
+            <label><input type="checkbox" id="dSoepel"> kleine spelfout = goed</label>
+          </div>
+          <p class="uitleg" style="margin:6px 0 0">Zet de toets alleen open terwijl de klas hem maakt. Leerlingen kunnen één keer inleveren; wis een poging als iemand opnieuw mag.</p>
+        </div>
+
+        <div class="detail-layout">
+          <div>
+            <div class="rij" style="margin-bottom:8px">
+              <div class="groepwissel" id="kaartSoort"><button data-s="label" class="actief">Antwoordkaart</button><button data-s="blind">Zoals de leerling</button></div>
+            </div>
+            <div id="dKaart"></div>
+            <div class="paneel" style="margin-top:14px">
+              <h2 style="font-size:18px">Welke vragen doen mee?</h2>
+              <p class="uitleg" style="margin:0">Vink uit wat je (nog) niet wilt toetsen. Dit kan alleen zolang nog niemand heeft ingeleverd.</p>
+              <div class="items-keuze" id="dItems"></div>
+            </div>
+          </div>
+          <div>
+            <div class="rij" style="justify-content:space-between;margin-bottom:8px">
+              <h2 style="margin:0">Resultaten</h2>
+              <button class="knop grijs klein" id="dExport">⬇ Excel (csv)</button>
+            </div>
+            <div class="tabel-wrap"><table class="tabel" id="dTabel"></table></div>
+            <div class="nog-niet uitleg" id="dNogNiet"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- OVERZICHT -->
+    <div id="tOverzicht" hidden>
+      <div class="rij" style="justify-content:space-between;margin-bottom:10px">
+        <p class="uitleg" style="margin:0">Cijfer = 1 + 9 × (goed / totaal). Klik op een cijfer om de antwoorden te zien.</p>
+        <button class="knop grijs klein" id="oExport">⬇ Excel (csv)</button>
+      </div>
+      <div class="tabel-wrap"><table class="tabel matrix" id="oTabel"></table></div>
+    </div>
+
+    <!-- LEERLINGEN -->
+    <div id="tLeerlingen" hidden>
+      <p class="uitleg">Leerlingen maken zelf een login met hun voornaam en een code van 4 cijfers (dezelfde login als bij de plus-opdrachten). Code vergeten? Die staat hieronder. Verwijder je een leerling, dan verdwijnen ook al zijn of haar antwoorden en is de naam weer vrij.</p>
+      <div class="tabel-wrap"><table class="tabel" id="lTabel"></table></div>
+    </div>
+  </section>
+</main>
+
+<!-- antwoorden van één leerling -->
+<div class="modaal" id="aModaal" hidden>
+  <div class="doos breed" style="max-width:760px">
+    <div class="rij" style="justify-content:space-between">
+      <h2 style="margin:0" id="aTitel"></h2>
+      <button class="knop grijs klein" id="aSluit">Sluiten ✕</button>
+    </div>
+    <p class="uitleg" id="aInfo"></p>
+    <p class="uitleg" style="margin-top:-6px">Klik op <b>goed</b>/<b>fout</b> om het om te zetten. <span class="tag bijna">bijna</span> = kleine spelfout.</p>
+    <div class="tabel-wrap"><table class="tabel" id="aTabel"></table></div>
+    <div class="rij" style="justify-content:space-between;margin-top:14px">
+      <div class="rij">
+        <button class="knop grijs klein" id="aVorige">← Vorige</button>
+        <button class="knop grijs klein" id="aVolgende">Volgende →</button>
+      </div>
+      <button class="knop rood klein" id="aWis">Wis poging (opnieuw laten maken)</button>
+    </div>
+  </div>
+</div>
+
+<!-- nieuwe klas -->
+<div class="modaal" id="kModaal" hidden>
+  <div class="doos">
+    <h2>Nieuwe klas</h2>
+    <label class="veld"><span>Naam</span><input id="kNaam" placeholder="bijv. Groep 5/6 Aron"></label>
+    <label class="veld"><span>Klascode (typen leerlingen in)</span><input id="kCode"></label>
+    <div class="melding fout" id="kMelding"></div>
+    <div class="rij" style="justify-content:flex-end">
+      <button class="knop grijs" id="kAnnuleer">Annuleren</button>
+      <button class="knop" id="kOpslaan">Aanmaken</button>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="js/leerkracht.js?v=3"></script>
+</body>
+</html>

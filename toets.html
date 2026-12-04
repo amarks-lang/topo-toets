@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Topo Toets maken</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/stijl.css?v=3">
+</head>
+<body>
+<div id="demoBand" class="demo-band" hidden>Demo-modus: alles blijft in deze browser · klascode: demo</div>
+<div class="kopbalk"><div class="binnen">
+  <a class="merk" href="index.html"><span class="bol">🗺️</span> Topo Toets</a>
+  <div class="rechts">
+    <span class="wie" id="wie"></span>
+    <button class="kopknop" id="uitlog" hidden>Uitloggen</button>
+  </div>
+</div></div>
+
+<main>
+  <!-- 1. inloggen -->
+  <section id="sLogin" class="smal" hidden>
+    <h1>Inloggen voor de toets</h1>
+    <div class="paneel">
+      <label class="veld"><span>Klascode</span><input id="klas" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="bijv. linde-ab12"></label>
+      <label class="veld"><span>Je voornaam</span><input id="naam" autocomplete="off" spellcheck="false" maxlength="30"></label>
+      <label class="veld"><span>Je geheime code (4 cijfers)</span><input id="pin" inputmode="numeric" maxlength="4" autocomplete="off" type="password"></label>
+      <label class="veld" id="pin2Veld" hidden><span>Typ je geheime code nog een keer</span><input id="pin2" inputmode="numeric" maxlength="4" autocomplete="off" type="password"></label>
+      <div class="melding fout" id="loginMelding"></div>
+      <div class="rij">
+        <button class="knop groot" id="loginKnop">Inloggen</button>
+        <button class="knop grijs" id="nieuwKnop">Ik heb nog geen login</button>
+      </div>
+      <p class="uitleg" id="nieuwUitleg" hidden>Kies zelf een geheime code van 4 cijfers en onthoud hem goed. Heb je al een login van de plus-opdrachten? Die werkt hier ook.</p>
+    </div>
+  </section>
+
+  <!-- 2. toets kiezen -->
+  <section id="sKies" hidden>
+    <h1 id="hoi">Hoi!</h1>
+    <p class="uitleg">Kies de toets die je juf of meester heeft gezegd. Let goed op: groep 5 of groep 6?</p>
+    <div class="toetskaarten" id="toetsLijst"></div>
+    <div class="paneel" id="geenToets" hidden style="margin-top:14px">
+      <b>Er staat nu geen toets voor je klaar.</b>
+      <p class="uitleg" style="margin:6px 0 12px">Vraag je juf of meester of de toets al open staat.</p>
+      <button class="knop" id="verversKnop">Opnieuw kijken</button>
+    </div>
+  </section>
+
+  <!-- 3. toets maken / uitslag bekijken -->
+  <section id="sToets" hidden>
+    <div class="toets-kop">
+      <button class="knop grijs klein" id="terug">← Terug</button>
+      <h1 id="toetsTitel"></h1>
+      <span class="groep-label" id="toetsGroep"></span>
+    </div>
+    <div class="toets-layout">
+      <div class="kaart-kolom" id="kaart"></div>
+      <div>
+        <div class="voortgang" id="voortgang"><span id="vTekst"></span><div class="balk"><span id="vBalk"></span></div></div>
+        <div class="paneel" id="uitslagKop" hidden></div>
+        <form class="vragen" id="vragen" autocomplete="off" onsubmit="return false"></form>
+        <div class="actiebalk" id="actie">
+          <button class="knop groen groot" id="inleverKnop">Inleveren ✓</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. klaar -->
+  <section id="sKlaar" class="smal" hidden>
+    <div class="paneel uitslag">
+      <div class="emoji">🎉</div>
+      <h1>Ingeleverd!</h1>
+      <div id="klaarScore"></div>
+      <p class="uitleg" id="klaarUitleg"></p>
+      <div class="rij" style="justify-content:center;margin-top:16px">
+        <button class="knop" id="naarLijst">Naar mijn toetsen</button>
+        <button class="knop grijs" id="bekijkUitslag" hidden>Bekijk wat goed was</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="modaal" id="modaal" hidden>
+  <div class="doos">
+    <h2 id="mTitel"></h2>
+    <p id="mTekst"></p>
+    <div class="rij" style="justify-content:flex-end">
+      <button class="knop grijs" id="mNee">Nee, nog niet</button>
+      <button class="knop groen" id="mJa">Ja, inleveren</button>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="js/toets.js?v=3"></script>
+</body>
+</html>

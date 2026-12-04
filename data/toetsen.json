@@ -1,0 +1,3139 @@
+{
+ "nederland": {
+  "naam": "Nederland",
+  "groep5": {
+   "categorieen": [
+    {
+     "key": "provincies",
+     "titel": "Provincies",
+     "items": [
+      {
+       "label": "1",
+       "x": 0.6473,
+       "y": 0.53,
+       "antwoord": "Gelderland"
+      },
+      {
+       "label": "2",
+       "x": 0.4848,
+       "y": 0.64,
+       "antwoord": "Noord-Brabant"
+      },
+      {
+       "label": "3",
+       "x": 0.6219,
+       "y": 0.3,
+       "antwoord": "Friesland"
+      },
+      {
+       "label": "4",
+       "x": 0.7632,
+       "y": 0.445,
+       "antwoord": "Overijssel"
+      },
+      {
+       "label": "5",
+       "x": 0.3279,
+       "y": 0.555,
+       "antwoord": "Zuid-Holland"
+      },
+      {
+       "label": "6",
+       "x": 0.4071,
+       "y": 0.42,
+       "antwoord": "Noord-Holland"
+      },
+      {
+       "label": "7",
+       "x": 0.7915,
+       "y": 0.345,
+       "antwoord": "Drenthe"
+      },
+      {
+       "label": "8",
+       "x": 0.8268,
+       "y": 0.262,
+       "antwoord": "Groningen"
+      },
+      {
+       "label": "9",
+       "x": 0.653,
+       "y": 0.715,
+       "antwoord": "Limburg"
+      },
+      {
+       "label": "10",
+       "x": 0.1767,
+       "y": 0.665,
+       "antwoord": "Zeeland"
+      },
+      {
+       "label": "11",
+       "x": 0.5654,
+       "y": 0.43,
+       "antwoord": "Flevoland"
+      },
+      {
+       "label": "12",
+       "x": 0.4876,
+       "y": 0.52,
+       "antwoord": "Utrecht"
+      }
+     ]
+    }
+   ]
+  },
+  "groep6": {
+   "categorieen": [
+    {
+     "key": "provincies",
+     "titel": "Provincies",
+     "items": [
+      {
+       "label": "1",
+       "x": 0.655,
+       "y": 0.5088,
+       "antwoord": "Gelderland"
+      },
+      {
+       "label": "2",
+       "x": 0.52,
+       "y": 0.6926,
+       "antwoord": "Noord-Brabant"
+      },
+      {
+       "label": "3",
+       "x": 0.59,
+       "y": 0.2615,
+       "antwoord": "Friesland"
+      },
+      {
+       "label": "4",
+       "x": 0.7,
+       "y": 0.4381,
+       "antwoord": "Overijssel"
+      },
+      {
+       "label": "5",
+       "x": 0.37,
+       "y": 0.5795,
+       "antwoord": "Zuid-Holland"
+      },
+      {
+       "label": "6",
+       "x": 0.43,
+       "y": 0.3321,
+       "antwoord": "Noord-Holland"
+      },
+      {
+       "label": "7",
+       "x": 0.7,
+       "y": 0.3039,
+       "antwoord": "Drenthe"
+      },
+      {
+       "label": "8",
+       "x": 0.76,
+       "y": 0.212,
+       "antwoord": "Groningen"
+      },
+      {
+       "label": "9",
+       "x": 0.59,
+       "y": 0.7774,
+       "antwoord": "Limburg"
+      },
+      {
+       "label": "10",
+       "x": 0.29,
+       "y": 0.7562,
+       "antwoord": "Zeeland"
+      },
+      {
+       "label": "11",
+       "x": 0.505,
+       "y": 0.4452,
+       "antwoord": "Flevoland"
+      },
+      {
+       "label": "12",
+       "x": 0.515,
+       "y": 0.5441,
+       "antwoord": "Utrecht"
+      }
+     ]
+    },
+    {
+     "key": "steden",
+     "titel": "Hoofdsteden",
+     "items": [
+      {
+       "label": "A",
+       "x": 0.6933,
+       "y": 0.1779,
+       "antwoord": "Groningen"
+      },
+      {
+       "label": "B",
+       "x": 0.5725,
+       "y": 0.1835,
+       "antwoord": "Leeuwarden"
+      },
+      {
+       "label": "C",
+       "x": 0.694,
+       "y": 0.245,
+       "antwoord": "Assen"
+      },
+      {
+       "label": "D",
+       "x": 0.6241,
+       "y": 0.3915,
+       "antwoord": "Zwolle"
+      },
+      {
+       "label": "E",
+       "x": 0.5283,
+       "y": 0.3928,
+       "antwoord": "Lelystad"
+      },
+      {
+       "label": "F",
+       "x": 0.3989,
+       "y": 0.4312,
+       "antwoord": "Haarlem"
+      },
+      {
+       "label": "G",
+       "x": 0.4755,
+       "y": 0.5189,
+       "antwoord": "Utrecht"
+      },
+      {
+       "label": "H",
+       "x": 0.3475,
+       "y": 0.5231,
+       "antwoord": "Den Haag"
+      },
+      {
+       "label": "I",
+       "x": 0.5986,
+       "y": 0.5524,
+       "antwoord": "Arnhem"
+      },
+      {
+       "label": "J",
+       "x": 0.5053,
+       "y": 0.6373,
+       "antwoord": "'s-Hertogenbosch"
+      },
+      {
+       "label": "K",
+       "x": 0.2429,
+       "y": 0.6975,
+       "antwoord": "Middelburg"
+      },
+      {
+       "label": "L",
+       "x": 0.5692,
+       "y": 0.8945,
+       "antwoord": "Maastricht"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "overijssel": {
+  "naam": "Overijssel",
+  "groep5": {
+   "categorieen": [
+    {
+     "key": "steden",
+     "titel": "Steden",
+     "items": [
+      {
+       "label": "1",
+       "x": 0.2218,
+       "y": 0.4275,
+       "antwoord": "Kampen"
+      },
+      {
+       "label": "2",
+       "x": 0.3195,
+       "y": 0.4716,
+       "antwoord": "Zwolle"
+      },
+      {
+       "label": "3",
+       "x": 0.5206,
+       "y": 0.6292,
+       "antwoord": "Nijverdal"
+      },
+      {
+       "label": "4",
+       "x": 0.6237,
+       "y": 0.6325,
+       "antwoord": "Almelo"
+      },
+      {
+       "label": "5",
+       "x": 0.766,
+       "y": 0.6776,
+       "antwoord": "Oldenzaal"
+      },
+      {
+       "label": "6",
+       "x": 0.548,
+       "y": 0.6844,
+       "antwoord": "Rijssen"
+      },
+      {
+       "label": "7",
+       "x": 0.695,
+       "y": 0.7268,
+       "antwoord": "Hengelo"
+      },
+      {
+       "label": "8",
+       "x": 0.3609,
+       "y": 0.7379,
+       "antwoord": "Deventer"
+      },
+      {
+       "label": "9",
+       "x": 0.7503,
+       "y": 0.7759,
+       "antwoord": "Enschede"
+      }
+     ]
+    },
+    {
+     "key": "wateren",
+     "titel": "Wateren",
+     "items": [
+      {
+       "label": "A",
+       "x": 0.313,
+       "y": 0.6189,
+       "antwoord": "IJssel"
+      },
+      {
+       "label": "B",
+       "x": 0.5439,
+       "y": 0.8002,
+       "antwoord": "Twentekanaal"
+      }
+     ]
+    },
+    {
+     "key": "gebieden",
+     "titel": "Gebieden",
+     "items": [
+      {
+       "label": "I",
+       "x": 0.7,
+       "y": 0.6544,
+       "antwoord": "Twente"
+      }
+     ]
+    }
+   ]
+  },
+  "groep6": {
+   "categorieen": [
+    {
+     "key": "steden",
+     "titel": "Steden",
+     "items": [
+      {
+       "label": "1",
+       "x": 0.3287,
+       "y": 0.1869,
+       "antwoord": "Steenwijk"
+      },
+      {
+       "label": "2",
+       "x": 0.3097,
+       "y": 0.2602,
+       "antwoord": "Giethoorn"
+      },
+      {
+       "label": "3",
+       "x": 0.3789,
+       "y": 0.334,
+       "antwoord": "Staphorst"
+      },
+      {
+       "label": "4",
+       "x": 0.5968,
+       "y": 0.4059,
+       "antwoord": "Hardenberg"
+      },
+      {
+       "label": "5",
+       "x": 0.2218,
+       "y": 0.4275,
+       "antwoord": "Kampen"
+      },
+      {
+       "label": "6",
+       "x": 0.3195,
+       "y": 0.4716,
+       "antwoord": "Zwolle"
+      },
+      {
+       "label": "7",
+       "x": 0.5206,
+       "y": 0.6292,
+       "antwoord": "Nijverdal"
+      },
+      {
+       "label": "8",
+       "x": 0.6238,
+       "y": 0.6324,
+       "antwoord": "Almelo"
+      },
+      {
+       "label": "9",
+       "x": 0.766,
+       "y": 0.6776,
+       "antwoord": "Oldenzaal"
+      },
+      {
+       "label": "10",
+       "x": 0.548,
+       "y": 0.6844,
+       "antwoord": "Rijssen"
+      },
+      {
+       "label": "11",
+       "x": 0.695,
+       "y": 0.7268,
+       "antwoord": "Hengelo"
+      },
+      {
+       "label": "12",
+       "x": 0.3609,
+       "y": 0.7379,
+       "antwoord": "Deventer"
+      },
+      {
+       "label": "13",
+       "x": 0.7503,
+       "y": 0.7759,
+       "antwoord": "Enschede"
+      }
+     ]
+    },
+    {
+     "key": "wateren",
+     "titel": "Wateren",
+     "items": [
+      {
+       "label": "A",
+       "x": 0.4287,
+       "y": 0.4641,
+       "antwoord": "Overijsselse Vecht"
+      },
+      {
+       "label": "B",
+       "x": 0.313,
+       "y": 0.6189,
+       "antwoord": "IJssel"
+      },
+      {
+       "label": "C",
+       "x": 0.5439,
+       "y": 0.8002,
+       "antwoord": "Twentekanaal"
+      }
+     ]
+    },
+    {
+     "key": "gebieden",
+     "titel": "Gebieden",
+     "items": [
+      {
+       "label": "I",
+       "x": 0.477,
+       "y": 0.5088,
+       "antwoord": "Salland"
+      },
+      {
+       "label": "II",
+       "x": 0.7,
+       "y": 0.6544,
+       "antwoord": "Twente"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "limburg": {
+  "naam": "Limburg",
+  "groep5": {
+   "categorieen": [
+    {
+     "key": "steden",
+     "titel": "Steden",
+     "items": [
+      {
+       "label": "1",
+       "x": 0.5404,
+       "y": 0.294,
+       "antwoord": "Venray"
+      },
+      {
+       "label": "2",
+       "x": 0.7036,
+       "y": 0.4179,
+       "antwoord": "Venlo"
+      },
+      {
+       "label": "3",
+       "x": 0.3262,
+       "y": 0.5126,
+       "antwoord": "Weert"
+      },
+      {
+       "label": "4",
+       "x": 0.5594,
+       "y": 0.5587,
+       "antwoord": "Roermond"
+      },
+      {
+       "label": "5",
+       "x": 0.4667,
+       "y": 0.7157,
+       "antwoord": "Sittard"
+      },
+      {
+       "label": "6",
+       "x": 0.5628,
+       "y": 0.8077,
+       "antwoord": "Heerlen"
+      },
+      {
+       "label": "7",
+       "x": 0.6273,
+       "y": 0.8143,
+       "antwoord": "Kerkrade"
+      },
+      {
+       "label": "8",
+       "x": 0.438,
+       "y": 0.8232,
+       "antwoord": "Valkenburg"
+      },
+      {
+       "label": "9",
+       "x": 0.3211,
+       "y": 0.8358,
+       "antwoord": "Maastricht"
+      }
+     ]
+    },
+    {
+     "key": "wateren",
+     "titel": "Wateren",
+     "items": [
+      {
+       "label": "A",
+       "x": 0.6132,
+       "y": 0.4806,
+       "antwoord": "Maas"
+      }
+     ]
+    },
+    {
+     "key": "gebieden",
+     "titel": "Gebieden",
+     "items": [
+      {
+       "label": "I",
+       "x": 0.3533,
+       "y": 0.874,
+       "antwoord": "St Pietersberg"
+      },
+      {
+       "label": "II",
+       "x": 0.5427,
+       "y": 0.913,
+       "antwoord": "Vaalserberg"
+      }
+     ]
+    }
+   ]
+  },
+  "groep6": {
+   "categorieen": [
+    {
+     "key": "steden",
+     "titel": "Steden",
+     "items": [
+      {
+       "label": "1",
+       "x": 0.5404,
+       "y": 0.294,
+       "antwoord": "Venray"
+      },
+      {
+       "label": "2",
+       "x": 0.6048,
+       "y": 0.3506,
+       "antwoord": "Horst"
+      },
+      {
+       "label": "3",
+       "x": 0.7036,
+       "y": 0.4179,
+       "antwoord": "Venlo"
+      },
+      {
+       "label": "4",
+       "x": 0.3262,
+       "y": 0.5126,
+       "antwoord": "Weert"
+      },
+      {
+       "label": "5",
+       "x": 0.5594,
+       "y": 0.5587,
+       "antwoord": "Roermond"
+      },
+      {
+       "label": "6",
+       "x": 0.4667,
+       "y": 0.7157,
+       "antwoord": "Sittard"
+      },
+      {
+       "label": "7",
+       "x": 0.6004,
+       "y": 0.7861,
+       "antwoord": "Landgraaf"
+      },
+      {
+       "label": "8",
+       "x": 0.5606,
+       "y": 0.8088,
+       "antwoord": "Heerlen"
+      },
+      {
+       "label": "9",
+       "x": 0.6289,
+       "y": 0.816,
+       "antwoord": "Kerkrade"
+      },
+      {
+       "label": "10",
+       "x": 0.438,
+       "y": 0.8232,
+       "antwoord": "Valkenburg"
+      },
+      {
+       "label": "11",
+       "x": 0.3211,
+       "y": 0.8358,
+       "antwoord": "Maastricht"
+      },
+      {
+       "label": "12",
+       "x": 0.5958,
+       "y": 0.8982,
+       "antwoord": "Vaals"
+      }
+     ]
+    },
+    {
+     "key": "wateren",
+     "titel": "Wateren",
+     "items": [
+      {
+       "label": "A",
+       "x": 0.6132,
+       "y": 0.4806,
+       "antwoord": "Maas"
+      },
+      {
+       "label": "B",
+       "x": 0.4045,
+       "y": 0.5296,
+       "antwoord": "Kanaal Wessem-Nederweert"
+      },
+      {
+       "label": "C",
+       "x": 0.4424,
+       "y": 0.6345,
+       "antwoord": "Julianakanaal"
+      },
+      {
+       "label": "D",
+       "x": 0.498,
+       "y": 0.8586,
+       "antwoord": "Geul"
+      }
+     ]
+    },
+    {
+     "key": "gebieden",
+     "titel": "Gebieden",
+     "items": [
+      {
+       "label": "I",
+       "x": 0.3533,
+       "y": 0.874,
+       "antwoord": "St Pietersberg"
+      },
+      {
+       "label": "II",
+       "x": 0.5427,
+       "y": 0.913,
+       "antwoord": "Vaalserberg"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "noord-brabant": {
+  "naam": "Noord-Brabant",
+  "groep5": {
+   "categorieen": [
+    {
+     "key": "steden",
+     "titel": "Steden",
+     "items": [
+      {
+       "label": "1",
+       "x": 0.6765,
+       "y": 0.2967,
+       "antwoord": "Oss"
+      },
+      {
+       "label": "2",
+       "x": 0.5855,
+       "y": 0.3466,
+       "antwoord": "'s-Hertogenbosch"
+      },
+      {
+       "label": "3",
+       "x": 0.577,
+       "y": 0.3961,
+       "antwoord": "Vught"
+      },
+      {
+       "label": "4",
+       "x": 0.3572,
+       "y": 0.4467,
+       "antwoord": "Breda"
+      },
+      {
+       "label": "5",
+       "x": 0.4942,
+       "y": 0.4727,
+       "antwoord": "Tilburg"
+      },
+      {
+       "label": "6",
+       "x": 0.2229,
+       "y": 0.4936,
+       "antwoord": "Roosendaal"
+      },
+      {
+       "label": "7",
+       "x": 0.1482,
+       "y": 0.5241,
+       "antwoord": "Bergen op Zoom"
+      },
+      {
+       "label": "8",
+       "x": 0.7421,
+       "y": 0.5348,
+       "antwoord": "Helmond"
+      },
+      {
+       "label": "9",
+       "x": 0.6631,
+       "y": 0.5697,
+       "antwoord": "Eindhoven"
+      }
+     ]
+    },
+    {
+     "key": "wateren",
+     "titel": "Wateren",
+     "items": [
+      {
+       "label": "A",
+       "x": 0.7218,
+       "y": 0.4754,
+       "antwoord": "Zuid-Willemsvaart"
+      },
+      {
+       "label": "B",
+       "x": 0.5775,
+       "y": 0.5205,
+       "antwoord": "Wilhelminakanaal"
+      }
+     ]
+    },
+    {
+     "key": "gebieden",
+     "titel": "Gebieden",
+     "items": [
+      {
+       "label": "I",
+       "x": 0.3771,
+       "y": 0.2949,
+       "antwoord": "De Biesbos"
+      }
+     ]
+    }
+   ]
+  },
+  "groep6": {
+   "categorieen": [
+    {
+     "key": "steden",
+     "titel": "Steden",
+     "items": [
+      {
+       "label": "1",
+       "x": 0.6765,
+       "y": 0.2967,
+       "antwoord": "Oss"
+      },
+      {
+       "label": "2",
+       "x": 0.5855,
+       "y": 0.3466,
+       "antwoord": "'s-Hertogenbosch"
+      },
+      {
+       "label": "3",
+       "x": 0.4839,
+       "y": 0.3663,
+       "antwoord": "Waalwijk"
+      },
+      {
+       "label": "4",
+       "x": 0.7217,
+       "y": 0.3841,
+       "antwoord": "Uden"
+      },
+      {
+       "label": "5",
+       "x": 0.577,
+       "y": 0.3961,
+       "antwoord": "Vught"
+      },
+      {
+       "label": "6",
+       "x": 0.6914,
+       "y": 0.4215,
+       "antwoord": "Veghel"
+      },
+      {
+       "label": "7",
+       "x": 0.3572,
+       "y": 0.4467,
+       "antwoord": "Breda"
+      },
+      {
+       "label": "8",
+       "x": 0.4942,
+       "y": 0.4727,
+       "antwoord": "Tilburg"
+      },
+      {
+       "label": "9",
+       "x": 0.2229,
+       "y": 0.4936,
+       "antwoord": "Roosendaal"
+      },
+      {
+       "label": "10",
+       "x": 0.1482,
+       "y": 0.5241,
+       "antwoord": "Bergen op Zoom"
+      },
+      {
+       "label": "11",
+       "x": 0.7421,
+       "y": 0.5348,
+       "antwoord": "Helmond"
+      },
+      {
+       "label": "12",
+       "x": 0.6631,
+       "y": 0.5697,
+       "antwoord": "Eindhoven"
+      }
+     ]
+    },
+    {
+     "key": "wateren",
+     "titel": "Wateren",
+     "items": [
+      {
+       "label": "A",
+       "x": 0.7999,
+       "y": 0.303,
+       "antwoord": "Maas"
+      },
+      {
+       "label": "B",
+       "x": 0.248,
+       "y": 0.365,
+       "antwoord": "Hollandsch Diep"
+      },
+      {
+       "label": "C",
+       "x": 0.7218,
+       "y": 0.4754,
+       "antwoord": "Zuid-Willemsvaart"
+      },
+      {
+       "label": "D",
+       "x": 0.5775,
+       "y": 0.5205,
+       "antwoord": "Wilhelminakanaal"
+      }
+     ]
+    },
+    {
+     "key": "gebieden",
+     "titel": "Gebieden",
+     "items": [
+      {
+       "label": "I",
+       "x": 0.3771,
+       "y": 0.2949,
+       "antwoord": "De Biesbos"
+      },
+      {
+       "label": "II",
+       "x": 0.518,
+       "y": 0.6078,
+       "antwoord": "Kempen"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "utrecht": {
+  "naam": "Utrecht",
+  "groep5": {
+   "categorieen": [
+    {
+     "key": "steden",
+     "titel": "Steden",
+     "items": [
+      {
+       "label": "1",
+       "x": 0.575,
+       "y": 0.379,
+       "antwoord": "Soest"
+      },
+      {
+       "label": "2",
+       "x": 0.6732,
+       "y": 0.4153,
+       "antwoord": "Amersfoort"
+      },
+      {
+       "label": "3",
+       "x": 0.4045,
+       "y": 0.5429,
+       "antwoord": "Utrecht"
+      },
+      {
+       "label": "4",
+       "x": 0.5179,
+       "y": 0.5445,
+       "antwoord": "Zeist"
+      },
+      {
+       "label": "5",
+       "x": 0.161,
+       "y": 0.5541,
+       "antwoord": "Woerden"
+      },
+      {
+       "label": "6",
+       "x": 0.3637,
+       "y": 0.6655,
+       "antwoord": "Nieuwegein"
+      },
+      {
+       "label": "7",
+       "x": 0.8519,
+       "y": 0.6663,
+       "antwoord": "Veenendaal"
+      },
+      {
+       "label": "8",
+       "x": 0.4532,
+       "y": 0.667,
+       "antwoord": "Houten"
+      }
+     ]
+    },
+    {
+     "key": "wateren",
+     "titel": "Wateren",
+     "items": [
+      {
+       "label": "A",
+       "x": 0.3569,
+       "y": 0.5254,
+       "antwoord": "Amsterdam-Rijnkanaal"
+      },
+      {
+       "label": "B",
+       "x": 0.305,
+       "y": 0.7873,
+       "antwoord": "Lek"
+      }
+     ]
+    }
+   ]
+  },
+  "groep6": {
+   "categorieen": [
+    {
+     "key": "steden",
+     "titel": "Steden",
+     "items": [
+      {
+       "label": "1",
+       "x": 0.5696,
+       "y": 0.3028,
+       "antwoord": "Baarn"
+      },
+      {
+       "label": "2",
+       "x": 0.1366,
+       "y": 0.3127,
+       "antwoord": "Mijdrecht"
+      },
+      {
+       "label": "3",
+       "x": 0.2792,
+       "y": 0.3775,
+       "antwoord": "Breukelen"
+      },
+      {
+       "label": "4",
+       "x": 0.575,
+       "y": 0.379,
+       "antwoord": "Soest"
+      },
+      {
+       "label": "5",
+       "x": 0.6732,
+       "y": 0.4153,
+       "antwoord": "Amersfoort"
+      },
+      {
+       "label": "6",
+       "x": 0.3211,
+       "y": 0.4467,
+       "antwoord": "Maarssen"
+      },
+      {
+       "label": "7",
+       "x": 0.719,
+       "y": 0.4599,
+       "antwoord": "Leusden"
+      },
+      {
+       "label": "8",
+       "x": 0.4635,
+       "y": 0.5046,
+       "antwoord": "De Bilt"
+      },
+      {
+       "label": "9",
+       "x": 0.4045,
+       "y": 0.5429,
+       "antwoord": "Utrecht"
+      },
+      {
+       "label": "10",
+       "x": 0.5179,
+       "y": 0.5445,
+       "antwoord": "Zeist"
+      },
+      {
+       "label": "11",
+       "x": 0.161,
+       "y": 0.5541,
+       "antwoord": "Woerden"
+      },
+      {
+       "label": "12",
+       "x": 0.3636,
+       "y": 0.6658,
+       "antwoord": "Nieuwegein"
+      },
+      {
+       "label": "13",
+       "x": 0.852,
+       "y": 0.6663,
+       "antwoord": "Veenendaal"
+      },
+      {
+       "label": "14",
+       "x": 0.4532,
+       "y": 0.667,
+       "antwoord": "Houten"
+      },
+      {
+       "label": "15",
+       "x": 0.6317,
+       "y": 0.7744,
+       "antwoord": "Wijk bij Duurstede"
+      }
+     ]
+    },
+    {
+     "key": "wateren",
+     "titel": "Wateren",
+     "items": [
+      {
+       "label": "A",
+       "x": 0.3569,
+       "y": 0.5254,
+       "antwoord": "Amsterdam-Rijnkanaal"
+      },
+      {
+       "label": "B",
+       "x": 0.305,
+       "y": 0.7873,
+       "antwoord": "Lek"
+      }
+     ]
+    },
+    {
+     "key": "gebieden",
+     "titel": "Gebieden",
+     "items": [
+      {
+       "label": "I",
+       "x": 0.6,
+       "y": 0.45,
+       "antwoord": "Utrechtse Heuvelrug"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "gelderland": {
+  "naam": "Gelderland",
+  "groep5": {
+   "categorieen": [
+    {
+     "key": "steden",
+     "titel": "Steden",
+     "items": [
+      {
+       "label": "1",
+       "x": 0.3584,
+       "y": 0.3107,
+       "antwoord": "Harderwijk"
+      },
+      {
+       "label": "2",
+       "x": 0.5213,
+       "y": 0.4294,
+       "antwoord": "Apeldoorn"
+      },
+      {
+       "label": "3",
+       "x": 0.3447,
+       "y": 0.493,
+       "antwoord": "Barneveld"
+      },
+      {
+       "label": "4",
+       "x": 0.3804,
+       "y": 0.5888,
+       "antwoord": "Ede"
+      },
+      {
+       "label": "5",
+       "x": 0.4979,
+       "y": 0.6364,
+       "antwoord": "Arnhem"
+      },
+      {
+       "label": "6",
+       "x": 0.673,
+       "y": 0.65,
+       "antwoord": "Doetinchem"
+      },
+      {
+       "label": "7",
+       "x": 0.2765,
+       "y": 0.7204,
+       "antwoord": "Tiel"
+      },
+      {
+       "label": "8",
+       "x": 0.473,
+       "y": 0.7608,
+       "antwoord": "Nijmegen"
+      }
+     ]
+    },
+    {
+     "key": "wateren",
+     "titel": "Wateren",
+     "items": [
+      {
+       "label": "A",
+       "x": 0.622,
+       "y": 0.4714,
+       "antwoord": "IJssel"
+      },
+      {
+       "label": "B",
+       "x": 0.386,
+       "y": 0.7059,
+       "antwoord": "Waal"
+      }
+     ]
+    },
+    {
+     "key": "gebieden",
+     "titel": "Gebieden",
+     "items": [
+      {
+       "label": "I",
+       "x": 0.463,
+       "y": 0.4715,
+       "antwoord": "Veluwe"
+      }
+     ]
+    }
+   ]
+  },
+  "groep6": {
+   "categorieen": [
+    {
+     "key": "steden",
+     "titel": "Steden",
+     "items": [
+      {
+       "label": "1",
+       "x": 0.5257,
+       "y": 0.3056,
+       "antwoord": "Epe"
+      },
+      {
+       "label": "2",
+       "x": 0.3584,
+       "y": 0.3107,
+       "antwoord": "Harderwijk"
+      },
+      {
+       "label": "3",
+       "x": 0.5213,
+       "y": 0.4294,
+       "antwoord": "Apeldoorn"
+      },
+      {
+       "label": "4",
+       "x": 0.3447,
+       "y": 0.493,
+       "antwoord": "Barneveld"
+      },
+      {
+       "label": "5",
+       "x": 0.3804,
+       "y": 0.5888,
+       "antwoord": "Ede"
+      },
+      {
+       "label": "6",
+       "x": 0.4979,
+       "y": 0.6364,
+       "antwoord": "Arnhem"
+      },
+      {
+       "label": "7",
+       "x": 0.872,
+       "y": 0.6435,
+       "antwoord": "Winterswijk"
+      },
+      {
+       "label": "8",
+       "x": 0.3851,
+       "y": 0.6461,
+       "antwoord": "Wageningen"
+      },
+      {
+       "label": "9",
+       "x": 0.673,
+       "y": 0.65,
+       "antwoord": "Doetinchem"
+      },
+      {
+       "label": "10",
+       "x": 0.2765,
+       "y": 0.7204,
+       "antwoord": "Tiel"
+      },
+      {
+       "label": "11",
+       "x": 0.473,
+       "y": 0.7608,
+       "antwoord": "Nijmegen"
+      }
+     ]
+    },
+    {
+     "key": "wateren",
+     "titel": "Wateren",
+     "items": [
+      {
+       "label": "A",
+       "x": 0.622,
+       "y": 0.4714,
+       "antwoord": "IJssel"
+      },
+      {
+       "label": "B",
+       "x": 0.386,
+       "y": 0.7059,
+       "antwoord": "Waal"
+      },
+      {
+       "label": "C",
+       "x": 0.5718,
+       "y": 0.7389,
+       "antwoord": "Rijn"
+      },
+      {
+       "label": "D",
+       "x": 0.37,
+       "y": 0.7816,
+       "antwoord": "Maas"
+      }
+     ]
+    },
+    {
+     "key": "gebieden",
+     "titel": "Gebieden",
+     "items": [
+      {
+       "label": "I",
+       "x": 0.463,
+       "y": 0.4715,
+       "antwoord": "Veluwe"
+      },
+      {
+       "label": "II",
+       "x": 0.7589,
+       "y": 0.5971,
+       "antwoord": "Achterhoek"
+      },
+      {
+       "label": "III",
+       "x": 0.26,
+       "y": 0.65,
+       "antwoord": "Betuwe"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "flevoland": {
+  "naam": "Flevoland",
+  "groep5": {
+   "categorieen": [
+    {
+     "key": "steden",
+     "titel": "Steden",
+     "items": [
+      {
+       "label": "1",
+       "x": 0.6779,
+       "y": 0.346,
+       "antwoord": "Emmeloord"
+      },
+      {
+       "label": "2",
+       "x": 0.5397,
+       "y": 0.3906,
+       "antwoord": "Urk"
+      },
+      {
+       "label": "3",
+       "x": 0.6548,
+       "y": 0.5182,
+       "antwoord": "Dronten"
+      },
+      {
+       "label": "4",
+       "x": 0.4246,
+       "y": 0.5335,
+       "antwoord": "Lelystad"
+      },
+      {
+       "label": "5",
+       "x": 0.1805,
+       "y": 0.6613,
+       "antwoord": "Almere"
+      },
+      {
+       "label": "6",
+       "x": 0.4935,
+       "y": 0.6985,
+       "antwoord": "Zeewolde"
+      }
+     ]
+    },
+    {
+     "key": "wateren",
+     "titel": "Wateren",
+     "items": [
+      {
+       "label": "A",
+       "x": 0.4141,
+       "y": 0.362,
+       "antwoord": "IJsselmeer"
+      },
+      {
+       "label": "B",
+       "x": 0.2078,
+       "y": 0.509,
+       "antwoord": "Markermeer"
+      }
+     ]
+    },
+    {
+     "key": "gebieden",
+     "titel": "Gebieden",
+     "items": [
+      {
+       "label": "I",
+       "x": 0.6219,
+       "y": 0.285,
+       "antwoord": "Noordoostpolder"
+      },
+      {
+       "label": "II",
+       "x": 0.3039,
+       "y": 0.585,
+       "antwoord": "Oostvaardersplassen"
+      }
+     ]
+    }
+   ]
+  },
+  "groep6": {
+   "categorieen": [
+    {
+     "key": "steden",
+     "titel": "Steden",
+     "items": [
+      {
+       "label": "1",
+       "x": 0.6779,
+       "y": 0.346,
+       "antwoord": "Emmeloord"
+      },
+      {
+       "label": "2",
+       "x": 0.7941,
+       "y": 0.3482,
+       "antwoord": "Marknesse"
+      },
+      {
+       "label": "3",
+       "x": 0.5397,
+       "y": 0.3906,
+       "antwoord": "Urk"
+      },
+      {
+       "label": "4",
+       "x": 0.5818,
+       "y": 0.4782,
+       "antwoord": "Swifterbant"
+      },
+      {
+       "label": "5",
+       "x": 0.6548,
+       "y": 0.5182,
+       "antwoord": "Dronten"
+      },
+      {
+       "label": "6",
+       "x": 0.4246,
+       "y": 0.5335,
+       "antwoord": "Lelystad"
+      },
+      {
+       "label": "7",
+       "x": 0.6328,
+       "y": 0.5829,
+       "antwoord": "Biddinghuizen"
+      },
+      {
+       "label": "8",
+       "x": 0.2391,
+       "y": 0.6384,
+       "antwoord": "Almere Buiten"
+      },
+      {
+       "label": "9",
+       "x": 0.1801,
+       "y": 0.6595,
+       "antwoord": "Almere Stad"
+      },
+      {
+       "label": "10",
+       "x": 0.1871,
+       "y": 0.6951,
+       "antwoord": "Almere Haven"
+      },
+      {
+       "label": "11",
+       "x": 0.4935,
+       "y": 0.6985,
+       "antwoord": "Zeewolde"
+      }
+     ]
+    },
+    {
+     "key": "wateren",
+     "titel": "Wateren",
+     "items": [
+      {
+       "label": "A",
+       "x": 0.4141,
+       "y": 0.362,
+       "antwoord": "IJsselmeer"
+      },
+      {
+       "label": "B",
+       "x": 0.2078,
+       "y": 0.509,
+       "antwoord": "Markermeer"
+      },
+      {
+       "label": "C",
+       "x": 0.2869,
+       "y": 0.7275,
+       "antwoord": "Gooimeer"
+      },
+      {
+       "label": "D",
+       "x": 0.6076,
+       "y": 0.6596,
+       "antwoord": "Veluwemeer"
+      }
+     ]
+    },
+    {
+     "key": "gebieden",
+     "titel": "Gebieden",
+     "items": [
+      {
+       "label": "I",
+       "x": 0.6219,
+       "y": 0.285,
+       "antwoord": "Noordoostpolder"
+      },
+      {
+       "label": "II",
+       "x": 0.3039,
+       "y": 0.585,
+       "antwoord": "Oostvaardersplassen"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "friesland": {
+  "naam": "Friesland",
+  "groep5": {
+   "categorieen": [
+    {
+     "key": "steden",
+     "titel": "Steden",
+     "items": [
+      {
+       "label": "1",
+       "x": 0.708,
+       "y": 0.3187,
+       "antwoord": "Dokkum"
+      },
+      {
+       "label": "2",
+       "x": 0.5972,
+       "y": 0.4552,
+       "antwoord": "Leeuwarden"
+      },
+      {
+       "label": "3",
+       "x": 0.4089,
+       "y": 0.4811,
+       "antwoord": "Harlingen"
+      },
+      {
+       "label": "4",
+       "x": 0.7646,
+       "y": 0.5578,
+       "antwoord": "Drachten"
+      },
+      {
+       "label": "5",
+       "x": 0.5346,
+       "y": 0.6269,
+       "antwoord": "Sneek"
+      },
+      {
+       "label": "6",
+       "x": 0.6722,
+       "y": 0.702,
+       "antwoord": "Heerenveen"
+      }
+     ]
+    },
+    {
+     "key": "wateren",
+     "titel": "Wateren",
+     "items": [
+      {
+       "label": "A",
+       "x": 0.4,
+       "y": 0.3,
+       "antwoord": "Waddenzee"
+      },
+      {
+       "label": "B",
+       "x": 0.35,
+       "y": 0.8,
+       "antwoord": "IJsselmeer"
+      }
+     ]
+    },
+    {
+     "key": "gebieden",
+     "titel": "Gebieden",
+     "items": [
+      {
+       "label": "I",
+       "x": 0.185,
+       "y": 0.3844,
+       "antwoord": "Vlieland"
+      },
+      {
+       "label": "II",
+       "x": 0.36,
+       "y": 0.2544,
+       "antwoord": "Terschelling"
+      },
+      {
+       "label": "III",
+       "x": 0.575,
+       "y": 0.1979,
+       "antwoord": "Ameland"
+      },
+      {
+       "label": "IV",
+       "x": 0.815,
+       "y": 0.1625,
+       "antwoord": "Schiermonnikoog"
+      },
+      {
+       "label": "V",
+       "x": 0.3,
+       "y": 0.6445,
+       "antwoord": "Afsluitdijk"
+      }
+     ]
+    }
+   ]
+  },
+  "groep6": {
+   "categorieen": [
+    {
+     "key": "steden",
+     "titel": "Steden",
+     "items": [
+      {
+       "label": "1",
+       "x": 0.708,
+       "y": 0.3187,
+       "antwoord": "Dokkum"
+      },
+      {
+       "label": "2",
+       "x": 0.5972,
+       "y": 0.4552,
+       "antwoord": "Leeuwarden"
+      },
+      {
+       "label": "3",
+       "x": 0.4089,
+       "y": 0.4811,
+       "antwoord": "Harlingen"
+      },
+      {
+       "label": "4",
+       "x": 0.7646,
+       "y": 0.5578,
+       "antwoord": "Drachten"
+      },
+      {
+       "label": "5",
+       "x": 0.5348,
+       "y": 0.6262,
+       "antwoord": "Sneek"
+      },
+      {
+       "label": "6",
+       "x": 0.6112,
+       "y": 0.6951,
+       "antwoord": "Joure"
+      },
+      {
+       "label": "7",
+       "x": 0.6722,
+       "y": 0.702,
+       "antwoord": "Heerenveen"
+      },
+      {
+       "label": "8",
+       "x": 0.5684,
+       "y": 0.8142,
+       "antwoord": "Lemmer"
+      }
+     ]
+    },
+    {
+     "key": "wateren",
+     "titel": "Wateren",
+     "items": [
+      {
+       "label": "A",
+       "x": 0.147,
+       "y": 0.212,
+       "antwoord": "Noordzee"
+      },
+      {
+       "label": "B",
+       "x": 0.4,
+       "y": 0.3,
+       "antwoord": "Waddenzee"
+      },
+      {
+       "label": "C",
+       "x": 0.35,
+       "y": 0.8,
+       "antwoord": "IJsselmeer"
+      },
+      {
+       "label": "D",
+       "x": 0.646,
+       "y": 0.5439,
+       "antwoord": "Prinses Margrietkanaal"
+      },
+      {
+       "label": "E",
+       "x": 0.6095,
+       "y": 0.7695,
+       "antwoord": "Tjeukemeer"
+      }
+     ]
+    },
+    {
+     "key": "gebieden",
+     "titel": "Gebieden",
+     "items": [
+      {
+       "label": "I",
+       "x": 0.185,
+       "y": 0.3844,
+       "antwoord": "Vlieland"
+      },
+      {
+       "label": "II",
+       "x": 0.36,
+       "y": 0.2544,
+       "antwoord": "Terschelling"
+      },
+      {
+       "label": "III",
+       "x": 0.575,
+       "y": 0.1979,
+       "antwoord": "Ameland"
+      },
+      {
+       "label": "IV",
+       "x": 0.815,
+       "y": 0.1625,
+       "antwoord": "Schiermonnikoog"
+      },
+      {
+       "label": "V",
+       "x": 0.3,
+       "y": 0.6445,
+       "antwoord": "Afsluitdijk"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "groningen": {
+  "naam": "Groningen",
+  "groep5": {
+   "categorieen": [
+    {
+     "key": "steden",
+     "titel": "Steden",
+     "items": [
+      {
+       "label": "1",
+       "x": 0.4977,
+       "y": 0.2824,
+       "antwoord": "Uithuizen"
+      },
+      {
+       "label": "2",
+       "x": 0.4193,
+       "y": 0.3633,
+       "antwoord": "Winsum"
+      },
+      {
+       "label": "3",
+       "x": 0.6312,
+       "y": 0.3637,
+       "antwoord": "Delfzijl"
+      },
+      {
+       "label": "4",
+       "x": 0.4459,
+       "y": 0.4788,
+       "antwoord": "Groningen"
+      },
+      {
+       "label": "5",
+       "x": 0.4647,
+       "y": 0.5338,
+       "antwoord": "Haren"
+      },
+      {
+       "label": "6",
+       "x": 0.6971,
+       "y": 0.5567,
+       "antwoord": "Winschoten"
+      },
+      {
+       "label": "7",
+       "x": 0.6149,
+       "y": 0.5963,
+       "antwoord": "Veendam"
+      },
+      {
+       "label": "8",
+       "x": 0.6552,
+       "y": 0.7184,
+       "antwoord": "Stadskanaal"
+      },
+      {
+       "label": "9",
+       "x": 0.716,
+       "y": 0.8364,
+       "antwoord": "Ter Apel"
+      }
+     ]
+    },
+    {
+     "key": "wateren",
+     "titel": "Wateren",
+     "items": [
+      {
+       "label": "A",
+       "x": 0.268,
+       "y": 0.147,
+       "antwoord": "Noordzee"
+      },
+      {
+       "label": "B",
+       "x": 0.38,
+       "y": 0.19,
+       "antwoord": "Waddenzee"
+      }
+     ]
+    },
+    {
+     "key": "gebieden",
+     "titel": "Gebieden",
+     "items": [
+      {
+       "label": "I",
+       "x": 0.39,
+       "y": 0.14,
+       "antwoord": "Rottumerplaat"
+      },
+      {
+       "label": "II",
+       "x": 0.46,
+       "y": 0.14,
+       "antwoord": "Rottumeroog"
+      },
+      {
+       "label": "III",
+       "x": 0.583,
+       "y": 0.2374,
+       "antwoord": "Eemshaven"
+      }
+     ]
+    }
+   ]
+  },
+  "groep6": {
+   "categorieen": [
+    {
+     "key": "steden",
+     "titel": "Steden",
+     "items": [
+      {
+       "label": "1",
+       "x": 0.4977,
+       "y": 0.2824,
+       "antwoord": "Uithuizen"
+      },
+      {
+       "label": "2",
+       "x": 0.4193,
+       "y": 0.3633,
+       "antwoord": "Winsum"
+      },
+      {
+       "label": "3",
+       "x": 0.5976,
+       "y": 0.3721,
+       "antwoord": "Appingedam"
+      },
+      {
+       "label": "4",
+       "x": 0.633,
+       "y": 0.3632,
+       "antwoord": "Delfzijl"
+      },
+      {
+       "label": "5",
+       "x": 0.3581,
+       "y": 0.45,
+       "antwoord": "Zuidhorn"
+      },
+      {
+       "label": "6",
+       "x": 0.4459,
+       "y": 0.4788,
+       "antwoord": "Groningen"
+      },
+      {
+       "label": "7",
+       "x": 0.4647,
+       "y": 0.5338,
+       "antwoord": "Haren"
+      },
+      {
+       "label": "8",
+       "x": 0.6978,
+       "y": 0.5542,
+       "antwoord": "Winschoten"
+      },
+      {
+       "label": "9",
+       "x": 0.6149,
+       "y": 0.5963,
+       "antwoord": "Veendam"
+      },
+      {
+       "label": "10",
+       "x": 0.6839,
+       "y": 0.6011,
+       "antwoord": "Oude Pekela"
+      },
+      {
+       "label": "11",
+       "x": 0.6552,
+       "y": 0.7184,
+       "antwoord": "Stadskanaal"
+      },
+      {
+       "label": "12",
+       "x": 0.716,
+       "y": 0.8364,
+       "antwoord": "Ter Apel"
+      }
+     ]
+    },
+    {
+     "key": "wateren",
+     "titel": "Wateren",
+     "items": [
+      {
+       "label": "A",
+       "x": 0.268,
+       "y": 0.147,
+       "antwoord": "Noordzee"
+      },
+      {
+       "label": "B",
+       "x": 0.38,
+       "y": 0.19,
+       "antwoord": "Waddenzee"
+      },
+      {
+       "label": "C",
+       "x": 0.62,
+       "y": 0.28,
+       "antwoord": "Eems"
+      },
+      {
+       "label": "D",
+       "x": 0.5336,
+       "y": 0.4263,
+       "antwoord": "Eemskanaal"
+      },
+      {
+       "label": "E",
+       "x": 0.2281,
+       "y": 0.3199,
+       "antwoord": "Lauwersmeer"
+      }
+     ]
+    },
+    {
+     "key": "gebieden",
+     "titel": "Gebieden",
+     "items": [
+      {
+       "label": "I",
+       "x": 0.39,
+       "y": 0.14,
+       "antwoord": "Rottumerplaat"
+      },
+      {
+       "label": "II",
+       "x": 0.46,
+       "y": 0.14,
+       "antwoord": "Rottumeroog"
+      },
+      {
+       "label": "III",
+       "x": 0.583,
+       "y": 0.2374,
+       "antwoord": "Eemshaven"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "drenthe": {
+  "naam": "Drenthe",
+  "groep5": {
+   "categorieen": [
+    {
+     "key": "steden",
+     "titel": "Steden",
+     "items": [
+      {
+       "label": "1",
+       "x": 0.5416,
+       "y": 0.2651,
+       "antwoord": "Zuidlaren"
+      },
+      {
+       "label": "2",
+       "x": 0.4678,
+       "y": 0.3867,
+       "antwoord": "Assen"
+      },
+      {
+       "label": "3",
+       "x": 0.5005,
+       "y": 0.5688,
+       "antwoord": "Westerbork"
+      },
+      {
+       "label": "4",
+       "x": 0.6922,
+       "y": 0.657,
+       "antwoord": "Emmen"
+      },
+      {
+       "label": "5",
+       "x": 0.7466,
+       "y": 0.7252,
+       "antwoord": "Klazienaveen"
+      },
+      {
+       "label": "6",
+       "x": 0.4193,
+       "y": 0.7274,
+       "antwoord": "Hoogeveen"
+      },
+      {
+       "label": "7",
+       "x": 0.2404,
+       "y": 0.7606,
+       "antwoord": "Meppel"
+      },
+      {
+       "label": "8",
+       "x": 0.5888,
+       "y": 0.8037,
+       "antwoord": "Coevorden"
+      }
+     ]
+    },
+    {
+     "key": "wateren",
+     "titel": "Wateren",
+     "items": [
+      {
+       "label": "A",
+       "x": 0.3369,
+       "y": 0.556,
+       "antwoord": "Drentsche Hoofdvaart"
+      },
+      {
+       "label": "B",
+       "x": 0.3141,
+       "y": 0.78,
+       "antwoord": "Hoogeveense Vaart"
+      }
+     ]
+    },
+    {
+     "key": "gebieden",
+     "titel": "Gebieden",
+     "items": [
+      {
+       "label": "I",
+       "x": 0.584,
+       "y": 0.5475,
+       "antwoord": "Ellertsveld"
+      }
+     ]
+    }
+   ]
+  },
+  "groep6": {
+   "categorieen": [
+    {
+     "key": "steden",
+     "titel": "Steden",
+     "items": [
+      {
+       "label": "1",
+       "x": 0.3745,
+       "y": 0.2114,
+       "antwoord": "Roden"
+      },
+      {
+       "label": "2",
+       "x": 0.4645,
+       "y": 0.2135,
+       "antwoord": "Eelde-Paterswolde"
+      },
+      {
+       "label": "3",
+       "x": 0.5416,
+       "y": 0.2651,
+       "antwoord": "Zuidlaren"
+      },
+      {
+       "label": "4",
+       "x": 0.4678,
+       "y": 0.3867,
+       "antwoord": "Assen"
+      },
+      {
+       "label": "5",
+       "x": 0.5005,
+       "y": 0.5688,
+       "antwoord": "Westerbork"
+      },
+      {
+       "label": "6",
+       "x": 0.6922,
+       "y": 0.657,
+       "antwoord": "Emmen"
+      },
+      {
+       "label": "7",
+       "x": 0.7466,
+       "y": 0.7252,
+       "antwoord": "Klazienaveen"
+      },
+      {
+       "label": "8",
+       "x": 0.4193,
+       "y": 0.7274,
+       "antwoord": "Hoogeveen"
+      },
+      {
+       "label": "9",
+       "x": 0.2404,
+       "y": 0.7606,
+       "antwoord": "Meppel"
+      },
+      {
+       "label": "10",
+       "x": 0.3894,
+       "y": 0.7906,
+       "antwoord": "Zuidwolde"
+      },
+      {
+       "label": "11",
+       "x": 0.6807,
+       "y": 0.8017,
+       "antwoord": "Schoonebeek"
+      },
+      {
+       "label": "12",
+       "x": 0.5888,
+       "y": 0.8037,
+       "antwoord": "Coevorden"
+      }
+     ]
+    },
+    {
+     "key": "wateren",
+     "titel": "Wateren",
+     "items": [
+      {
+       "label": "A",
+       "x": 0.496,
+       "y": 0.3304,
+       "antwoord": "Noord-Willemskanaal"
+      },
+      {
+       "label": "B",
+       "x": 0.3369,
+       "y": 0.556,
+       "antwoord": "Drentsche Hoofdvaart"
+      },
+      {
+       "label": "C",
+       "x": 0.3141,
+       "y": 0.78,
+       "antwoord": "Hoogeveense Vaart"
+      },
+      {
+       "label": "D",
+       "x": 0.58,
+       "y": 0.72,
+       "antwoord": "Verlengde Hoogeveense Vaart"
+      }
+     ]
+    },
+    {
+     "key": "gebieden",
+     "titel": "Gebieden",
+     "items": [
+      {
+       "label": "I",
+       "x": 0.584,
+       "y": 0.5475,
+       "antwoord": "Ellertsveld"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "zeeland": {
+  "naam": "Zeeland",
+  "groep5": {
+   "categorieen": [
+    {
+     "key": "steden",
+     "titel": "Steden",
+     "items": [
+      {
+       "label": "1",
+       "x": 0.57,
+       "y": 0.2582,
+       "antwoord": "Zierikzee"
+      },
+      {
+       "label": "2",
+       "x": 0.2599,
+       "y": 0.382,
+       "antwoord": "Domburg"
+      },
+      {
+       "label": "3",
+       "x": 0.7934,
+       "y": 0.4271,
+       "antwoord": "Tholen"
+      },
+      {
+       "label": "4",
+       "x": 0.5498,
+       "y": 0.4664,
+       "antwoord": "Goes"
+      },
+      {
+       "label": "5",
+       "x": 0.3477,
+       "y": 0.4726,
+       "antwoord": "Middelburg"
+      },
+      {
+       "label": "6",
+       "x": 0.6008,
+       "y": 0.4922,
+       "antwoord": "Kapelle"
+      },
+      {
+       "label": "7",
+       "x": 0.3186,
+       "y": 0.5551,
+       "antwoord": "Vlissingen"
+      },
+      {
+       "label": "8",
+       "x": 0.4375,
+       "y": 0.5818,
+       "antwoord": "Borssele"
+      },
+      {
+       "label": "9",
+       "x": 0.5074,
+       "y": 0.7072,
+       "antwoord": "Terneuzen"
+      },
+      {
+       "label": "10",
+       "x": 0.6738,
+       "y": 0.7865,
+       "antwoord": "Hulst"
+      },
+      {
+       "label": "11",
+       "x": 0.5676,
+       "y": 0.8057,
+       "antwoord": "Axel"
+      }
+     ]
+    },
+    {
+     "key": "wateren",
+     "titel": "Wateren",
+     "items": [
+      {
+       "label": "A",
+       "x": 0.183,
+       "y": 0.318,
+       "antwoord": "Noordzee"
+      },
+      {
+       "label": "B",
+       "x": 0.7,
+       "y": 0.2,
+       "antwoord": "Grevelingenmeer"
+      },
+      {
+       "label": "C",
+       "x": 0.5,
+       "y": 0.27,
+       "antwoord": "Oosterschelde"
+      },
+      {
+       "label": "D",
+       "x": 0.4088,
+       "y": 0.6648,
+       "antwoord": "Westerschelde"
+      }
+     ]
+    },
+    {
+     "key": "gebieden",
+     "titel": "Gebieden",
+     "items": [
+      {
+       "label": "I",
+       "x": 0.4,
+       "y": 0.7844,
+       "antwoord": "Zeeuws-Vlaanderen"
+      }
+     ]
+    }
+   ]
+  },
+  "groep6": {
+   "categorieen": [
+    {
+     "key": "steden",
+     "titel": "Steden",
+     "items": [
+      {
+       "label": "1",
+       "x": 0.57,
+       "y": 0.2582,
+       "antwoord": "Zierikzee"
+      },
+      {
+       "label": "2",
+       "x": 0.2599,
+       "y": 0.382,
+       "antwoord": "Domburg"
+      },
+      {
+       "label": "3",
+       "x": 0.3857,
+       "y": 0.4037,
+       "antwoord": "Veere"
+      },
+      {
+       "label": "4",
+       "x": 0.7934,
+       "y": 0.4271,
+       "antwoord": "Tholen"
+      },
+      {
+       "label": "5",
+       "x": 0.5498,
+       "y": 0.4664,
+       "antwoord": "Goes"
+      },
+      {
+       "label": "6",
+       "x": 0.3477,
+       "y": 0.4726,
+       "antwoord": "Middelburg"
+      },
+      {
+       "label": "7",
+       "x": 0.6008,
+       "y": 0.4922,
+       "antwoord": "Kapelle"
+      },
+      {
+       "label": "8",
+       "x": 0.3427,
+       "y": 0.5224,
+       "antwoord": "Oost-Souburg"
+      },
+      {
+       "label": "9",
+       "x": 0.3167,
+       "y": 0.5577,
+       "antwoord": "Vlissingen"
+      },
+      {
+       "label": "10",
+       "x": 0.4375,
+       "y": 0.5818,
+       "antwoord": "Borssele"
+      },
+      {
+       "label": "11",
+       "x": 0.5074,
+       "y": 0.7072,
+       "antwoord": "Terneuzen"
+      },
+      {
+       "label": "12",
+       "x": 0.2568,
+       "y": 0.7213,
+       "antwoord": "Oostburg"
+      },
+      {
+       "label": "13",
+       "x": 0.6738,
+       "y": 0.7865,
+       "antwoord": "Hulst"
+      },
+      {
+       "label": "14",
+       "x": 0.5676,
+       "y": 0.8057,
+       "antwoord": "Axel"
+      }
+     ]
+    },
+    {
+     "key": "wateren",
+     "titel": "Wateren",
+     "items": [
+      {
+       "label": "A",
+       "x": 0.183,
+       "y": 0.318,
+       "antwoord": "Noordzee"
+      },
+      {
+       "label": "B",
+       "x": 0.7,
+       "y": 0.2,
+       "antwoord": "Grevelingenmeer"
+      },
+      {
+       "label": "C",
+       "x": 0.5,
+       "y": 0.27,
+       "antwoord": "Oosterschelde"
+      },
+      {
+       "label": "D",
+       "x": 0.4698,
+       "y": 0.4093,
+       "antwoord": "Veerse Meer"
+      },
+      {
+       "label": "E",
+       "x": 0.4088,
+       "y": 0.6648,
+       "antwoord": "Westerschelde"
+      }
+     ]
+    },
+    {
+     "key": "gebieden",
+     "titel": "Gebieden",
+     "items": [
+      {
+       "label": "I",
+       "x": 0.4,
+       "y": 0.7844,
+       "antwoord": "Zeeuws-Vlaanderen"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "zuid-holland": {
+  "naam": "Zuid-Holland",
+  "groep5": {
+   "categorieen": [
+    {
+     "key": "steden",
+     "titel": "Steden",
+     "items": [
+      {
+       "label": "1",
+       "x": 0.4578,
+       "y": 0.1922,
+       "antwoord": "Noordwijk aan Zee"
+      },
+      {
+       "label": "2",
+       "x": 0.4956,
+       "y": 0.2955,
+       "antwoord": "Leiden"
+      },
+      {
+       "label": "3",
+       "x": 0.5972,
+       "y": 0.3307,
+       "antwoord": "Alphen aan den Rijn"
+      },
+      {
+       "label": "4",
+       "x": 0.3753,
+       "y": 0.3947,
+       "antwoord": "Den Haag"
+      },
+      {
+       "label": "5",
+       "x": 0.4971,
+       "y": 0.4177,
+       "antwoord": "Zoetermeer"
+      },
+      {
+       "label": "6",
+       "x": 0.632,
+       "y": 0.4675,
+       "antwoord": "Gouda"
+      },
+      {
+       "label": "7",
+       "x": 0.4121,
+       "y": 0.4798,
+       "antwoord": "Delft"
+      },
+      {
+       "label": "8",
+       "x": 0.2737,
+       "y": 0.5153,
+       "antwoord": "Hoek van Holland"
+      },
+      {
+       "label": "9",
+       "x": 0.5519,
+       "y": 0.5737,
+       "antwoord": "Capelle aan den IJssel"
+      },
+      {
+       "label": "10",
+       "x": 0.4905,
+       "y": 0.5819,
+       "antwoord": "Rotterdam"
+      },
+      {
+       "label": "11",
+       "x": 0.4048,
+       "y": 0.5939,
+       "antwoord": "Vlaardingen"
+      },
+      {
+       "label": "12",
+       "x": 0.6136,
+       "y": 0.7183,
+       "antwoord": "Dordrecht"
+      }
+     ]
+    },
+    {
+     "key": "wateren",
+     "titel": "Wateren",
+     "items": [
+      {
+       "label": "A",
+       "x": 0.2,
+       "y": 0.14,
+       "antwoord": "Noordzee"
+      },
+      {
+       "label": "B",
+       "x": 0.5849,
+       "y": 0.5262,
+       "antwoord": "Hollandse IJssel"
+      },
+      {
+       "label": "C",
+       "x": 0.6767,
+       "y": 0.5907,
+       "antwoord": "Lek"
+      },
+      {
+       "label": "D",
+       "x": 0.3301,
+       "y": 0.7808,
+       "antwoord": "Haringvliet"
+      }
+     ]
+    },
+    {
+     "key": "gebieden",
+     "titel": "Gebieden",
+     "items": [
+      {
+       "label": "I",
+       "x": 0.28,
+       "y": 0.86,
+       "antwoord": "Goeree-Overflakkee"
+      }
+     ]
+    }
+   ]
+  },
+  "groep6": {
+   "categorieen": [
+    {
+     "key": "steden",
+     "titel": "Steden",
+     "items": [
+      {
+       "label": "1",
+       "x": 0.4578,
+       "y": 0.1922,
+       "antwoord": "Noordwijk aan Zee"
+      },
+      {
+       "label": "2",
+       "x": 0.4956,
+       "y": 0.2955,
+       "antwoord": "Leiden"
+      },
+      {
+       "label": "3",
+       "x": 0.4395,
+       "y": 0.3105,
+       "antwoord": "Wassenaar"
+      },
+      {
+       "label": "4",
+       "x": 0.5972,
+       "y": 0.3307,
+       "antwoord": "Alphen aan den Rijn"
+      },
+      {
+       "label": "5",
+       "x": 0.3587,
+       "y": 0.356,
+       "antwoord": "Scheveningen"
+      },
+      {
+       "label": "6",
+       "x": 0.3774,
+       "y": 0.3995,
+       "antwoord": "Den Haag"
+      },
+      {
+       "label": "7",
+       "x": 0.4971,
+       "y": 0.4177,
+       "antwoord": "Zoetermeer"
+      },
+      {
+       "label": "8",
+       "x": 0.632,
+       "y": 0.4675,
+       "antwoord": "Gouda"
+      },
+      {
+       "label": "9",
+       "x": 0.4121,
+       "y": 0.4798,
+       "antwoord": "Delft"
+      },
+      {
+       "label": "10",
+       "x": 0.2737,
+       "y": 0.5153,
+       "antwoord": "Hoek van Holland"
+      },
+      {
+       "label": "11",
+       "x": 0.5519,
+       "y": 0.5737,
+       "antwoord": "Capelle aan den IJssel"
+      },
+      {
+       "label": "12",
+       "x": 0.4905,
+       "y": 0.5819,
+       "antwoord": "Rotterdam"
+      },
+      {
+       "label": "13",
+       "x": 0.4048,
+       "y": 0.5939,
+       "antwoord": "Vlaardingen"
+      },
+      {
+       "label": "14",
+       "x": 0.7997,
+       "y": 0.6864,
+       "antwoord": "Gorinchem"
+      },
+      {
+       "label": "15",
+       "x": 0.6136,
+       "y": 0.7183,
+       "antwoord": "Dordrecht"
+      }
+     ]
+    },
+    {
+     "key": "wateren",
+     "titel": "Wateren",
+     "items": [
+      {
+       "label": "A",
+       "x": 0.2,
+       "y": 0.14,
+       "antwoord": "Noordzee"
+      },
+      {
+       "label": "B",
+       "x": 0.5849,
+       "y": 0.5262,
+       "antwoord": "Hollandse IJssel"
+      },
+      {
+       "label": "C",
+       "x": 0.6767,
+       "y": 0.5907,
+       "antwoord": "Lek"
+      },
+      {
+       "label": "D",
+       "x": 0.3301,
+       "y": 0.7808,
+       "antwoord": "Haringvliet"
+      },
+      {
+       "label": "E",
+       "x": 0.5405,
+       "y": 0.8469,
+       "antwoord": "Hollandsch Diep"
+      }
+     ]
+    },
+    {
+     "key": "gebieden",
+     "titel": "Gebieden",
+     "items": [
+      {
+       "label": "I",
+       "x": 0.3235,
+       "y": 0.4537,
+       "antwoord": "Westland"
+      },
+      {
+       "label": "II",
+       "x": 0.2,
+       "y": 0.6007,
+       "antwoord": "Maasvlakte"
+      },
+      {
+       "label": "III",
+       "x": 0.28,
+       "y": 0.86,
+       "antwoord": "Goeree-Overflakkee"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "noord-holland": {
+  "naam": "Noord-Holland",
+  "groep5": {
+   "categorieen": [
+    {
+     "key": "steden",
+     "titel": "Steden",
+     "items": [
+      {
+       "label": "1",
+       "x": 0.4241,
+       "y": 0.2135,
+       "antwoord": "Den Burg"
+      },
+      {
+       "label": "2",
+       "x": 0.3975,
+       "y": 0.2901,
+       "antwoord": "Den Helder"
+      },
+      {
+       "label": "3",
+       "x": 0.8159,
+       "y": 0.4804,
+       "antwoord": "Enkhuizen"
+      },
+      {
+       "label": "4",
+       "x": 0.3954,
+       "y": 0.521,
+       "antwoord": "Alkmaar"
+      },
+      {
+       "label": "5",
+       "x": 0.6367,
+       "y": 0.5259,
+       "antwoord": "Hoorn"
+      },
+      {
+       "label": "6",
+       "x": 0.562,
+       "y": 0.6302,
+       "antwoord": "Purmerend"
+      },
+      {
+       "label": "7",
+       "x": 0.2913,
+       "y": 0.6642,
+       "antwoord": "IJmuiden"
+      },
+      {
+       "label": "8",
+       "x": 0.3137,
+       "y": 0.7246,
+       "antwoord": "Haarlem"
+      },
+      {
+       "label": "9",
+       "x": 0.2336,
+       "y": 0.7291,
+       "antwoord": "Zandvoort"
+      },
+      {
+       "label": "10",
+       "x": 0.5103,
+       "y": 0.7298,
+       "antwoord": "Amsterdam"
+      },
+      {
+       "label": "11",
+       "x": 0.7364,
+       "y": 0.844,
+       "antwoord": "Hilversum"
+      }
+     ]
+    },
+    {
+     "key": "wateren",
+     "titel": "Wateren",
+     "items": [
+      {
+       "label": "A",
+       "x": 0.72,
+       "y": 0.18,
+       "antwoord": "Waddenzee"
+      },
+      {
+       "label": "B",
+       "x": 0.1314,
+       "y": 0.489,
+       "antwoord": "Noordzee"
+      },
+      {
+       "label": "C",
+       "x": 0.8523,
+       "y": 0.412,
+       "antwoord": "IJsselmeer"
+      },
+      {
+       "label": "D",
+       "x": 0.7887,
+       "y": 0.582,
+       "antwoord": "Markermeer"
+      },
+      {
+       "label": "E",
+       "x": 0.357,
+       "y": 0.6745,
+       "antwoord": "Noordzeekanaal"
+      }
+     ]
+    },
+    {
+     "key": "gebieden",
+     "titel": "Gebieden",
+     "items": [
+      {
+       "label": "I",
+       "x": 0.4551,
+       "y": 0.165,
+       "antwoord": "Texel"
+      },
+      {
+       "label": "II",
+       "x": 0.735,
+       "y": 0.251,
+       "antwoord": "Afsluitdijk"
+      },
+      {
+       "label": "III",
+       "x": 0.4043,
+       "y": 0.7849,
+       "antwoord": "Schiphol"
+      }
+     ]
+    }
+   ]
+  },
+  "groep6": {
+   "categorieen": [
+    {
+     "key": "steden",
+     "titel": "Steden",
+     "items": [
+      {
+       "label": "1",
+       "x": 0.4241,
+       "y": 0.2135,
+       "antwoord": "Den Burg"
+      },
+      {
+       "label": "2",
+       "x": 0.3975,
+       "y": 0.2901,
+       "antwoord": "Den Helder"
+      },
+      {
+       "label": "3",
+       "x": 0.8155,
+       "y": 0.4801,
+       "antwoord": "Enkhuizen"
+      },
+      {
+       "label": "4",
+       "x": 0.3961,
+       "y": 0.5205,
+       "antwoord": "Alkmaar"
+      },
+      {
+       "label": "5",
+       "x": 0.6367,
+       "y": 0.5259,
+       "antwoord": "Hoorn"
+      },
+      {
+       "label": "6",
+       "x": 0.3354,
+       "y": 0.5974,
+       "antwoord": "Castricum"
+      },
+      {
+       "label": "7",
+       "x": 0.562,
+       "y": 0.6302,
+       "antwoord": "Purmerend"
+      },
+      {
+       "label": "8",
+       "x": 0.6486,
+       "y": 0.6379,
+       "antwoord": "Volendam"
+      },
+      {
+       "label": "9",
+       "x": 0.2913,
+       "y": 0.6642,
+       "antwoord": "IJmuiden"
+      },
+      {
+       "label": "10",
+       "x": 0.4599,
+       "y": 0.6809,
+       "antwoord": "Zaandam"
+      },
+      {
+       "label": "11",
+       "x": 0.2336,
+       "y": 0.7291,
+       "antwoord": "Zandvoort"
+      },
+      {
+       "label": "12",
+       "x": 0.3137,
+       "y": 0.7246,
+       "antwoord": "Haarlem"
+      },
+      {
+       "label": "13",
+       "x": 0.5103,
+       "y": 0.7298,
+       "antwoord": "Amsterdam"
+      },
+      {
+       "label": "14",
+       "x": 0.7234,
+       "y": 0.8061,
+       "antwoord": "Bussum"
+      },
+      {
+       "label": "15",
+       "x": 0.7364,
+       "y": 0.844,
+       "antwoord": "Hilversum"
+      }
+     ]
+    },
+    {
+     "key": "wateren",
+     "titel": "Wateren",
+     "items": [
+      {
+       "label": "A",
+       "x": 0.72,
+       "y": 0.18,
+       "antwoord": "Waddenzee"
+      },
+      {
+       "label": "B",
+       "x": 0.1314,
+       "y": 0.489,
+       "antwoord": "Noordzee"
+      },
+      {
+       "label": "C",
+       "x": 0.8523,
+       "y": 0.412,
+       "antwoord": "IJsselmeer"
+      },
+      {
+       "label": "D",
+       "x": 0.7887,
+       "y": 0.582,
+       "antwoord": "Markermeer"
+      },
+      {
+       "label": "E",
+       "x": 0.6398,
+       "y": 0.756,
+       "antwoord": "IJmeer"
+      },
+      {
+       "label": "F",
+       "x": 0.357,
+       "y": 0.6745,
+       "antwoord": "Noordzeekanaal"
+      },
+      {
+       "label": "G",
+       "x": 0.4005,
+       "y": 0.3672,
+       "antwoord": "Noordhollands Kanaal"
+      }
+     ]
+    },
+    {
+     "key": "gebieden",
+     "titel": "Gebieden",
+     "items": [
+      {
+       "label": "I",
+       "x": 0.4551,
+       "y": 0.165,
+       "antwoord": "Texel"
+      },
+      {
+       "label": "II",
+       "x": 0.735,
+       "y": 0.251,
+       "antwoord": "Afsluitdijk"
+      },
+      {
+       "label": "III",
+       "x": 0.33,
+       "y": 0.84,
+       "antwoord": "Haarlemmermeer"
+      },
+      {
+       "label": "IV",
+       "x": 0.4043,
+       "y": 0.7849,
+       "antwoord": "Schiphol"
+      },
+      {
+       "label": "V",
+       "x": 0.653,
+       "y": 0.862,
+       "antwoord": "Het Gooi"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
